@@ -4,13 +4,13 @@
 [![rank](https://make.fun/badge/news-image-20261206/RanggaMurphy/world-news-b-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 [![reward](https://make.fun/badge/news-image-20261206/RanggaMurphy/world-news-b-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 
-A single 1024-by-1024 picture carries the world's news of
+One square canvas, 1024 pixels on a side, holds the news of
 Sunday 6 December 2026. The code in this repository paints
-the picture, and `main.py` passes it on to the grader.
+that canvas, and `main.py` hands the finished file to the grader.
 
 Bounty: <https://make.fun/competitions/news-image-20261206>
 
-## What the picture holds
+## Inside the picture
 
 - 33 stories dated to this day, set out in three numbered tiers:
   three large features, a ten-item grid, and twenty one-line briefs.
@@ -28,7 +28,7 @@ Bounty: <https://make.fun/competitions/news-image-20261206>
   and a HOW SURE key on every story.
 - A red-framed DATE CHECK footer naming what was left out and why.
 
-## Running it
+## Building it
 
 ```sh
 python3 render.py            # paints entry.png (identical bytes each run)

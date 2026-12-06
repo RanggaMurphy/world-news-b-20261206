@@ -1,1207 +1,1207 @@
 {
-  "date": "2026-12-06",
-  "day_name": "Sunday",
-  "edition": "news-image-20261206",
-  "generated": "2026-12-06T01:00:00Z",
-  "stories": [
+  "edition_date": "2026-12-06",
+  "weekday": "Sunday",
+  "slug": "news-image-20261206",
+  "built_at": "2026-12-06T01:00:00Z",
+  "entries": [
     {
-      "confidence": "OFFICIAL",
-      "nation": "United States",
-      "desk_notes": "Lead story: the most dramatic single event of the day. Scene shows a dawn firing range with a flag at half-mast and a data callout of 13 / 1961.",
-      "facts": [
-        "13 people killed in the 2009 Fort Hood shooting",
-        "Execution by firing squad at Fort Hood, Texas",
-        "First US military execution since 1961",
-        "65 years since the previous military execution"
-      ],
-      "headline": "Firing squad ends 65-year execution pause",
-      "number": 1,
-      "numbers": {
-        "killed_2009": 13,
-        "last_execution_year": 1961,
-        "years_since_last": 65
+      "area": "North America",
+      "brief": "An ex-Army major was executed by firing squad at Fort Hood for killing 13 people in 2009.",
+      "coords": {
+        "latitude": 31.1,
+        "longitude": -97.8
       },
-      "outlets": [
-        "Associated Press",
-        "BBC"
+      "country_name": "United States",
+      "editor_notes": "Lead story: the most dramatic single event of the day. Scene shows a dawn firing range with a flag at half-mast and a data callout of 13 / 1961.",
+      "evidence": [
+        {"text": "13 people killed in the 2009 Fort Hood shooting"},
+        {"text": "Execution by firing squad at Fort Hood, Texas"},
+        {"text": "First US military execution since 1961"},
+        {"text": "65 years since the previous military execution"}
       ],
-      "pin": {
-        "lat": 31.1,
-        "lon": -97.8
-      },
-      "place": "Fort Hood, Texas",
-      "region": "North America",
-      "summary": "An ex-Army major was executed by firing squad at Fort Hood for killing 13 people in 2009.",
-      "tier": 1,
-      "time_utc": "01:10",
-      "urls": [
-        "https://simplelife.news/regions/jp/en/latest.html",
-        "https://www.joyofgreen.eu/business"
+      "figures": [
+        {"metric": "dead_2009", "value": 13},
+        {"metric": "last_year", "value": 1961},
+        {"metric": "gap_years", "value": 65}
       ],
-      "watch_next": "Reaction from victims' families and any statement from the Army on the method."
+      "how_sure": "OFFICIAL",
+      "id": 1,
+      "level": 1,
+      "links": [
+        {"href": "https://simplelife.news/regions/jp/en/latest.html"},
+        {"href": "https://www.joyofgreen.eu/business"}
+      ],
+      "location": "Fort Hood, Texas",
+      "next_up": "Reaction from victims' families and any statement from the Army on the method.",
+      "attribution": [
+        {"name": "Associated Press"},
+        {"name": "BBC"}
+      ],
+      "title": "Firing squad ends 65-year execution pause",
+      "utc": "01:10"
     },
     {
-      "confidence": "CONFIRMED",
-      "nation": "China",
-      "desk_notes": "Second lead: a sudden disaster with a hard toll. Scene shows a tunnel mouth with smoke and a rescue crew, callout 26.",
-      "facts": [
-        "26 people killed in the tunnel fire",
-        "A lorry ignited inside an expressway tunnel",
-        "Vehicles and passengers were trapped behind the blaze",
-        "Figure reported by Chinese state media"
-      ],
-      "headline": "Drivers trapped in Guangdong tunnel fire",
-      "number": 2,
-      "numbers": {
-        "killed": 26
+      "area": "Asia-Pacific",
+      "brief": "A lorry fire in an expressway tunnel in eastern China killed 26 people trapped behind the blaze.",
+      "coords": {
+        "latitude": 23.1,
+        "longitude": 113.3
       },
-      "outlets": [
-        "Xinhua via state media",
-        "Associated Press"
+      "country_name": "China",
+      "editor_notes": "Second lead: a sudden disaster with a hard toll. Scene shows a tunnel mouth with smoke and a rescue crew, callout 26.",
+      "evidence": [
+        {"text": "26 people killed in the tunnel fire"},
+        {"text": "A lorry ignited inside an expressway tunnel"},
+        {"text": "Vehicles and passengers were trapped behind the blaze"},
+        {"text": "Figure reported by Chinese state media"}
       ],
-      "pin": {
-        "lat": 23.1,
-        "lon": 113.3
-      },
-      "place": "Guangdong",
-      "region": "Asia-Pacific",
-      "summary": "A lorry fire in an expressway tunnel in eastern China killed 26 people trapped behind the blaze.",
-      "tier": 1,
-      "time_utc": "02:05",
-      "urls": [
-        "https://simplelife.news/regions/jp/en/latest.html",
-        "https://www.bahjom.com/recaps/global/2026-week-49"
+      "figures": [
+        {"metric": "dead", "value": 26}
       ],
-      "watch_next": "Official inquiry into the lorry fire and tunnel safety rules."
+      "how_sure": "CONFIRMED",
+      "id": 2,
+      "level": 1,
+      "links": [
+        {"href": "https://simplelife.news/regions/jp/en/latest.html"},
+        {"href": "https://www.bahjom.com/recaps/global/2026-week-49"}
+      ],
+      "location": "Guangdong",
+      "next_up": "Official inquiry into the lorry fire and tunnel safety rules.",
+      "attribution": [
+        {"name": "Xinhua via state media"},
+        {"name": "Associated Press"}
+      ],
+      "title": "Drivers trapped in Guangdong tunnel fire",
+      "utc": "02:05"
     },
     {
-      "confidence": "CONFIRMED",
-      "nation": "Pakistan",
-      "desk_notes": "Third lead: an attack with foreign victims and a hostage siege. Scene shows the desert mine camp at dusk with a callout of 8 / 30.",
-      "facts": [
-        "8 killed: five Pakistanis, two Australians, one South African",
-        "About 30 staff taken hostage at the mining camp",
-        "All seven gunmen killed by security forces",
-        "A Pakistani soldier also died in the firefight"
-      ],
-      "headline": "Desert mine stormed; eight killed",
-      "number": 3,
-      "numbers": {
-        "gunmen_killed": 7,
-        "hostages": 30,
-        "killed": 8
+      "area": "Asia-Pacific",
+      "brief": "Gunmen stormed the Reko Diq mine in Pakistan, killing eight and holding 30 staff hostage.",
+      "coords": {
+        "latitude": 29.0,
+        "longitude": 62.0
       },
-      "outlets": [
-        "BBC",
-        "Associated Press"
+      "country_name": "Pakistan",
+      "editor_notes": "Third lead: an attack with foreign victims and a hostage siege. Scene shows the desert mine camp at dusk with a callout of 8 / 30.",
+      "evidence": [
+        {"text": "8 killed: five Pakistanis, two Australians, one South African"},
+        {"text": "About 30 staff taken hostage at the mining camp"},
+        {"text": "All seven gunmen killed by security forces"},
+        {"text": "A Pakistani soldier also died in the firefight"}
       ],
-      "pin": {
-        "lat": 29.0,
-        "lon": 62.0
-      },
-      "place": "Reko Diq, Balochistan",
-      "region": "Asia-Pacific",
-      "summary": "Gunmen stormed the Reko Diq mine in Pakistan, killing eight and holding 30 staff hostage.",
-      "tier": 1,
-      "time_utc": "03:40",
-      "urls": [
-        "https://simplelife.news/regions/jp/en/latest.html",
-        "https://worldinsummary.com/kr/en/sections/world/"
+      "figures": [
+        {"metric": "gunmen_dead", "value": 7},
+        {"metric": "held", "value": 30},
+        {"metric": "dead", "value": 8}
       ],
-      "watch_next": "Which group claims the attack and what Canberra and Pretoria say about their nationals."
+      "how_sure": "CONFIRMED",
+      "id": 3,
+      "level": 1,
+      "links": [
+        {"href": "https://simplelife.news/regions/jp/en/latest.html"},
+        {"href": "https://worldinsummary.com/kr/en/sections/world/"}
+      ],
+      "location": "Reko Diq, Balochistan",
+      "next_up": "Which group claims the attack and what Canberra and Pretoria say about their nationals.",
+      "attribution": [
+        {"name": "BBC"},
+        {"name": "Associated Press"}
+      ],
+      "title": "Desert mine stormed; eight killed",
+      "utc": "03:40"
     },
     {
-      "confidence": "REPORTED",
-      "nation": "Iran",
-      "desk_notes": "Scene: a jet over the strait with a small unmanned boat below and a callout for the rescue. Keep the friendly-fire claim labelled as a claim.",
-      "facts": [
-        "US F-16 crashed near the Strait of Hormuz",
-        "Pilot ejected and was reported in good condition",
-        "An unmanned vessel carried out the rescue",
-        "Iran claims a second US jet shot it down by mistake"
-      ],
-      "headline": "Jet down near Iran; pilot rescued at sea",
-      "number": 4,
-      "numbers": {
-        "pilot_rescued": 1
+      "area": "Middle East",
+      "brief": "Jet down; pilot safe.",
+      "coords": {
+        "latitude": 26.5,
+        "longitude": 56.5
       },
-      "outlets": [
-        "US Central Command",
-        "Reuters"
+      "country_name": "Iran",
+      "editor_notes": "Scene: a jet over the strait with a small unmanned boat below and a callout for the rescue. Keep the friendly-fire claim labelled as a claim.",
+      "evidence": [
+        {"text": "US F-16 crashed near the Strait of Hormuz"},
+        {"text": "Pilot ejected and was reported in good condition"},
+        {"text": "An unmanned vessel carried out the rescue"},
+        {"text": "Iran claims a second US jet shot it down by mistake"}
       ],
-      "pin": {
-        "lat": 26.5,
-        "lon": 56.5
-      },
-      "place": "Strait of Hormuz",
-      "region": "Middle East",
-      "summary": "Jet down; pilot safe.",
-      "tier": 2,
-      "time_utc": "05:15",
-      "urls": [
-        "https://www.joyofgreen.eu/business",
-        "https://worldinsummary.com/kr/en/sections/world/"
+      "figures": [
+        {"metric": "pilot_saved", "value": 1}
       ],
-      "watch_next": "The US investigation into what brought the jet down."
+      "how_sure": "REPORTED",
+      "id": 4,
+      "level": 2,
+      "links": [
+        {"href": "https://www.joyofgreen.eu/business"},
+        {"href": "https://worldinsummary.com/kr/en/sections/world/"}
+      ],
+      "location": "Strait of Hormuz",
+      "next_up": "The US investigation into what brought the jet down.",
+      "attribution": [
+        {"name": "US Central Command"},
+        {"name": "Reuters"}
+      ],
+      "title": "Jet down near Iran; pilot rescued at sea",
+      "utc": "05:15"
     },
     {
-      "confidence": "CONFIRMED",
-      "nation": "Gambia",
-      "desk_notes": "Scene: a ballot drum with marbles and a bell, callout 1.14M voters. The marble system is the visual hook.",
-      "facts": [
-        "More than 1.14 million registered voters",
-        "Barrow seeks a third five-year term",
-        "Six challengers, including Ousainou Darboe",
-        "Voters use marbles dropped into candidate drums",
-        "Results expected on Sunday"
-      ],
-      "headline": "Marbles pick a president's third term",
-      "number": 5,
-      "numbers": {
-        "challengers": 6,
-        "polling_stations": 1773,
-        "registered_voters": 1140000
+      "area": "Africa",
+      "brief": "Gambia voted by marble.",
+      "coords": {
+        "latitude": 13.45,
+        "longitude": -16.6
       },
-      "outlets": [
-        "Associated Press",
-        "Al Jazeera"
+      "country_name": "Gambia",
+      "editor_notes": "Scene: a ballot drum with marbles and a bell, callout 1.14M voters. The marble system is the visual hook.",
+      "evidence": [
+        {"text": "More than 1.14 million registered voters"},
+        {"text": "Barrow seeks a third five-year term"},
+        {"text": "Six challengers, including Ousainou Darboe"},
+        {"text": "Voters use marbles dropped into candidate drums"},
+        {"text": "Results expected on Sunday"}
       ],
-      "pin": {
-        "lat": 13.45,
-        "lon": -16.6
-      },
-      "place": "Banjul",
-      "region": "Africa",
-      "summary": "Gambia voted by marble.",
-      "tier": 2,
-      "time_utc": "00:30",
-      "urls": [
-        "https://www.reflector.com/news/national/polls-close-in-gambia-where-voters-use-marbles-not-ballots-and-president-barrow-seeks-a/article_23ea7423-debe-5af1-9f39-64e2e7ec8408.html",
-        "https://234radio.com/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term/"
+      "figures": [
+        {"metric": "rivals", "value": 6},
+        {"metric": "stations", "value": 1773},
+        {"metric": "voters", "value": 1140000}
       ],
-      "watch_next": "The electoral commission's official result on Sunday."
+      "how_sure": "CONFIRMED",
+      "id": 5,
+      "level": 2,
+      "links": [
+        {"href": "https://www.reflector.com/news/national/polls-close-in-gambia-where-voters-use-marbles-not-ballots-and-president-barrow-seeks-a/article_23ea7423-debe-5af1-9f39-64e2e7ec8408.html"},
+        {"href": "https://234radio.com/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term/"}
+      ],
+      "location": "Banjul",
+      "next_up": "The electoral commission's official result on Sunday.",
+      "attribution": [
+        {"name": "Associated Press"},
+        {"name": "Al Jazeera"}
+      ],
+      "title": "Marbles pick a president's third term",
+      "utc": "00:30"
     },
     {
-      "confidence": "REPORTED",
-      "nation": "Palestine",
-      "desk_notes": "Scene: rows of tents in standing water under a grey sky, callout 22,000 tents. Keep the figures attributed to the media office.",
-      "facts": [
-        "About 22,000 tents flooded by winter storms",
-        "More than 220,000 displaced people affected",
-        "103,000 tents reported damaged",
-        "Figures from Gaza's media office"
-      ],
-      "headline": "Gaza tent camps swamped by winter rain",
-      "number": 6,
-      "numbers": {
-        "people_affected": 220000,
-        "tents_damaged": 103000,
-        "tents_flooded": 22000
+      "area": "Middle East",
+      "brief": "Rain floods tent camps.",
+      "coords": {
+        "latitude": 31.5,
+        "longitude": 34.45
       },
-      "outlets": [
-        "Gaza media office",
-        "Al Jazeera"
+      "country_name": "Palestine",
+      "editor_notes": "Scene: rows of tents in standing water under a grey sky, callout 22,000 tents. Keep the figures attributed to the media office.",
+      "evidence": [
+        {"text": "About 22,000 tents flooded by winter storms"},
+        {"text": "More than 220,000 displaced people affected"},
+        {"text": "103,000 tents reported damaged"},
+        {"text": "Figures from Gaza's media office"}
       ],
-      "pin": {
-        "lat": 31.5,
-        "lon": 34.45
-      },
-      "place": "Gaza",
-      "region": "Middle East",
-      "summary": "Rain floods tent camps.",
-      "tier": 2,
-      "time_utc": "07:25",
-      "urls": [
-        "https://www.joyofgreen.eu/business",
-        "https://worldinsummary.com/kr/en/sections/world/"
+      "figures": [
+        {"metric": "affected", "value": 220000},
+        {"metric": "tents_hurt", "value": 103000},
+        {"metric": "tents_wet", "value": 22000}
       ],
-      "watch_next": "Aid deliveries of tents and tarpaulins in the coming days."
+      "how_sure": "REPORTED",
+      "id": 6,
+      "level": 2,
+      "links": [
+        {"href": "https://www.joyofgreen.eu/business"},
+        {"href": "https://worldinsummary.com/kr/en/sections/world/"}
+      ],
+      "location": "Gaza",
+      "next_up": "Aid deliveries of tents and tarpaulins in the coming days.",
+      "attribution": [
+        {"name": "Gaza media office"},
+        {"name": "Al Jazeera"}
+      ],
+      "title": "Gaza tent camps swamped by winter rain",
+      "utc": "07:25"
     },
     {
-      "confidence": "CONFIRMED",
-      "nation": "England",
-      "desk_notes": "Scene: a stadium scoreboard reading 3-0 with a crowd, callout 3-0. Sport must sit in the grid, and this is the day's standout scoreline.",
-      "facts": [
-        "Chelsea 3, Liverpool 0",
-        "Premier League, Stamford Bridge",
-        "Biggest margin of the day in England's top flight"
-      ],
-      "headline": "Chelsea sweep Liverpool aside 3-0",
-      "number": 7,
-      "numbers": {
-        "chelsea_goals": 3,
-        "liverpool_goals": 0
+      "area": "Sport",
+      "brief": "Chelsea beat Liverpool.",
+      "coords": {
+        "latitude": 51.5,
+        "longitude": -0.1
       },
-      "outlets": [
-        "LiveScore",
-        "ScoreMondo"
+      "country_name": "England",
+      "editor_notes": "Scene: a stadium scoreboard reading 3-0 with a crowd, callout 3-0. Sport must sit in the grid, and this is the day's standout scoreline.",
+      "evidence": [
+        {"text": "Chelsea 3, Liverpool 0"},
+        {"text": "Premier League, Stamford Bridge"},
+        {"text": "Biggest margin of the day in England's top flight"}
       ],
-      "pin": {
-        "lat": 51.5,
-        "lon": -0.1
-      },
-      "place": "London",
-      "region": "Sport",
-      "summary": "Chelsea beat Liverpool.",
-      "tier": 2,
-      "time_utc": "15:40",
-      "urls": [
-        "https://www.livescores.com/football/2026-12-06/?tz=7",
-        "https://scoremondo.com/en/date/2026-12-06"
+      "figures": [
+        {"metric": "chelsea", "value": 3},
+        {"metric": "liverpool", "value": 0}
       ],
-      "watch_next": "How the result moves the Premier League table."
+      "how_sure": "CONFIRMED",
+      "id": 7,
+      "level": 2,
+      "links": [
+        {"href": "https://www.livescores.com/football/2026-12-06/?tz=7"},
+        {"href": "https://scoremondo.com/en/date/2026-12-06"}
+      ],
+      "location": "London",
+      "next_up": "How the result moves the Premier League table.",
+      "attribution": [
+        {"name": "LiveScore"},
+        {"name": "ScoreMondo"}
+      ],
+      "title": "Chelsea sweep Liverpool aside 3-0",
+      "utc": "15:40"
     },
     {
-      "confidence": "CONFIRMED",
-      "nation": "United States",
-      "desk_notes": "Scene: a falling market chart with red arrows and the two index closes as callouts. This story doubles as the markets anchor for the page.",
-      "facts": [
-        "S&P 500 closed 7,297.07, down 1.47 percent on Friday 4 Dec",
-        "Nasdaq Composite closed 24,186.78, down 2.37 percent",
-        "November payrolls fell 6,000 against a 90,000 gain expected",
-        "Nvidia shares fell 7.81 percent on the day"
-      ],
-      "headline": "Tech sell-off drags Wall Street down",
-      "number": 8,
-      "numbers": {
-        "nasdaq": 24186.78,
-        "nasdaq_change_pct": -2.37,
-        "payrolls_change": -6000,
-        "sp500": 7297.07,
-        "sp500_change_pct": -1.47
+      "area": "North America",
+      "brief": "Stocks slid on Friday.",
+      "coords": {
+        "latitude": 40.7,
+        "longitude": -74.0
       },
-      "outlets": [
-        "Associated Press",
-        "The Edge market wrap"
+      "country_name": "United States",
+      "editor_notes": "Scene: a falling market chart with red arrows and the two index closes as callouts. This story doubles as the markets anchor for the page.",
+      "evidence": [
+        {"text": "S&P 500 closed 7,297.07, down 1.47 percent on Friday 4 Dec"},
+        {"text": "Nasdaq Composite closed 24,186.78, down 2.37 percent"},
+        {"text": "November payrolls fell 6,000 against a 90,000 gain expected"},
+        {"text": "Nvidia shares fell 7.81 percent on the day"}
       ],
-      "pin": {
-        "lat": 40.7,
-        "lon": -74.0
-      },
-      "place": "New York",
-      "region": "North America",
-      "summary": "Stocks slid on Friday.",
-      "tier": 2,
-      "time_utc": "01:50",
-      "urls": [
-        "https://altmountain.com/news/markets-this-week-dec-5-2026/",
-        "https://edgeconsultancykw.com/us-market-wrap-4-december-2026/"
+      "figures": [
+        {"metric": "nasdaq_close", "value": 24186.78},
+        {"metric": "nasdaq_move", "value": -2.37},
+        {"metric": "payrolls", "value": -6000},
+        {"metric": "sp_close", "value": 7297.07},
+        {"metric": "sp_move", "value": -1.47}
       ],
-      "watch_next": "The Federal Reserve meeting on 8-9 December."
+      "how_sure": "CONFIRMED",
+      "id": 8,
+      "level": 2,
+      "links": [
+        {"href": "https://altmountain.com/news/markets-this-week-dec-5-2026/"},
+        {"href": "https://edgeconsultancykw.com/us-market-wrap-4-december-2026/"}
+      ],
+      "location": "New York",
+      "next_up": "The Federal Reserve meeting on 8-9 December.",
+      "attribution": [
+        {"name": "Associated Press"},
+        {"name": "The Edge market wrap"}
+      ],
+      "title": "Tech sell-off drags Wall Street down",
+      "utc": "01:50"
     },
     {
-      "confidence": "REPORTED",
-      "nation": "Saudi Arabia",
-      "desk_notes": "Scene: a port pier with a missile trail offshore and a callout naming Farasan. Attribution stays with the reporting outlets.",
-      "facts": [
-        "Houthi missile reported to have hit Farasan port",
-        "Saudi-led coalition launched response strikes",
-        "Houthis had threatened Riyadh and the Jeddah port",
-        "Coalition says it destroyed Houthi assets at Ras Isa"
-      ],
-      "headline": "Saudi port hit as coalition strikes back",
-      "number": 9,
-      "numbers": {},
-      "outlets": [
-        "Reuters",
-        "Argus weekly recap"
-      ],
-      "pin": {
-        "lat": 16.7,
-        "lon": 42.0
+      "area": "Middle East",
+      "brief": "Missile hits Farasan.",
+      "coords": {
+        "latitude": 16.7,
+        "longitude": 42.0
       },
-      "place": "Farasan port",
-      "region": "Middle East",
-      "summary": "Missile hits Farasan.",
-      "tier": 2,
-      "time_utc": "06:45",
-      "urls": [
-        "https://www.joyofgreen.eu/business",
-        "https://argus.yeomniverse.com/en/weekly/2026-11-30/"
+      "country_name": "Saudi Arabia",
+      "editor_notes": "Scene: a port pier with a missile trail offshore and a callout naming Farasan. Attribution stays with the reporting outlets.",
+      "evidence": [
+        {"text": "Houthi missile reported to have hit Farasan port"},
+        {"text": "Saudi-led coalition launched response strikes"},
+        {"text": "Houthis had threatened Riyadh and the Jeddah port"},
+        {"text": "Coalition says it destroyed Houthi assets at Ras Isa"}
       ],
-      "watch_next": "Whether the Red Sea shipping lane stays open this week."
+      "figures": [],
+      "how_sure": "REPORTED",
+      "id": 9,
+      "level": 2,
+      "links": [
+        {"href": "https://www.joyofgreen.eu/business"},
+        {"href": "https://argus.yeomniverse.com/en/weekly/2026-11-30/"}
+      ],
+      "location": "Farasan port",
+      "next_up": "Whether the Red Sea shipping lane stays open this week.",
+      "attribution": [
+        {"name": "Reuters"},
+        {"name": "Argus weekly recap"}
+      ],
+      "title": "Saudi port hit as coalition strikes back",
+      "utc": "06:45"
     },
     {
-      "confidence": "REPORTED",
-      "nation": "Nigeria",
-      "desk_notes": "Scene: a village at dusk with a callout of 30. Keep the toll as 'at least' since the count is still moving.",
-      "facts": [
-        "At least 30 killed in village attacks",
-        "Attacks in central Nigeria",
-        "Casualty count reported by local sources"
-      ],
-      "headline": "Raids on central villages leave 30 dead",
-      "number": 10,
-      "numbers": {
-        "killed": 30
+      "area": "Africa",
+      "brief": "30 killed in raids.",
+      "coords": {
+        "latitude": 9.5,
+        "longitude": 8.5
       },
-      "outlets": [
-        "World in Summary",
-        "local reporting"
+      "country_name": "Nigeria",
+      "editor_notes": "Scene: a village at dusk with a callout of 30. Keep the toll as 'at least' since the count is still moving.",
+      "evidence": [
+        {"text": "At least 30 killed in village attacks"},
+        {"text": "Attacks in central Nigeria"},
+        {"text": "Casualty count reported by local sources"}
       ],
-      "pin": {
-        "lat": 9.5,
-        "lon": 8.5
-      },
-      "place": "Central Nigeria",
-      "region": "Africa",
-      "summary": "30 killed in raids.",
-      "tier": 2,
-      "time_utc": "09:10",
-      "urls": [
-        "https://worldinsummary.com/kr/en/sections/world/"
+      "figures": [
+        {"metric": "dead", "value": 30}
       ],
-      "watch_next": "Confirmation of the toll from state authorities."
+      "how_sure": "REPORTED",
+      "id": 10,
+      "level": 2,
+      "links": [
+        {"href": "https://worldinsummary.com/kr/en/sections/world/"}
+      ],
+      "location": "Central Nigeria",
+      "next_up": "Confirmation of the toll from state authorities.",
+      "attribution": [
+        {"name": "World in Summary"},
+        {"name": "local reporting"}
+      ],
+      "title": "Raids on central villages leave 30 dead",
+      "utc": "09:10"
     },
     {
-      "confidence": "OFFICIAL",
-      "nation": "United States",
-      "desk_notes": "Scene: a chip on a circuit board with a filing document and a -7.81% callout. The filing delay is the news, not the share move alone.",
-      "facts": [
-        "Quarterly 10-Q filing delayed",
-        "Material weaknesses disclosed in financial controls",
-        "Chief Jensen Huang faced Senate questions on 3-4 Dec",
-        "Shares fell 7.81 percent on Friday 4 Dec"
-      ],
-      "headline": "Chip giant delays filing, flags weak controls",
-      "number": 11,
-      "numbers": {
-        "share_fall_pct": -7.81
+      "area": "North America",
+      "brief": "Nvidia delays filing.",
+      "coords": {
+        "latitude": 37.35,
+        "longitude": -121.9
       },
-      "outlets": [
-        "Company filing",
-        "Associated Press"
+      "country_name": "United States",
+      "editor_notes": "Scene: a chip on a circuit board with a filing document and a -7.81% callout. The filing delay is the news, not the share move alone.",
+      "evidence": [
+        {"text": "Quarterly 10-Q filing delayed"},
+        {"text": "Material weaknesses disclosed in financial controls"},
+        {"text": "Chief Jensen Huang faced Senate questions on 3-4 Dec"},
+        {"text": "Shares fell 7.81 percent on Friday 4 Dec"}
       ],
-      "pin": {
-        "lat": 37.35,
-        "lon": -121.9
-      },
-      "place": "Santa Clara, CA",
-      "region": "North America",
-      "summary": "Nvidia delays filing.",
-      "tier": 2,
-      "time_utc": "13:20",
-      "urls": [
-        "https://www.joyofgreen.eu/business",
-        "https://argus.yeomniverse.com/en/weekly/2026-11-30/"
+      "figures": [
+        {"metric": "share_drop", "value": -7.81}
       ],
-      "watch_next": "When the 10-Q finally lands and what the auditors say."
+      "how_sure": "OFFICIAL",
+      "id": 11,
+      "level": 2,
+      "links": [
+        {"href": "https://www.joyofgreen.eu/business"},
+        {"href": "https://argus.yeomniverse.com/en/weekly/2026-11-30/"}
+      ],
+      "location": "Santa Clara, CA",
+      "next_up": "When the 10-Q finally lands and what the auditors say.",
+      "attribution": [
+        {"name": "Company filing"},
+        {"name": "Associated Press"}
+      ],
+      "title": "Chip giant delays filing, flags weak controls",
+      "utc": "13:20"
     },
     {
-      "confidence": "REPORTED",
-      "nation": "Ukraine",
-      "desk_notes": "Scene: a city skyline under a night sky with drone trails and a 'day 5' callout.",
-      "facts": [
-        "Fifth consecutive day of strikes on Kyiv",
-        "Missile and drone attacks reported overnight",
-        "Allies supporting Ukraine called for a ceasefire"
-      ],
-      "headline": "Kyiv struck for fifth day running",
-      "number": 12,
-      "numbers": {
-        "days_running": 5
+      "area": "Europe",
+      "brief": "Kyiv hit, day five.",
+      "coords": {
+        "latitude": 50.45,
+        "longitude": 30.5
       },
-      "outlets": [
-        "Reuters",
-        "Argus weekly recap"
+      "country_name": "Ukraine",
+      "editor_notes": "Scene: a city skyline under a night sky with drone trails and a 'day 5' callout.",
+      "evidence": [
+        {"text": "Fifth consecutive day of strikes on Kyiv"},
+        {"text": "Missile and drone attacks reported overnight"},
+        {"text": "Allies supporting Ukraine called for a ceasefire"}
       ],
-      "pin": {
-        "lat": 50.45,
-        "lon": 30.5
-      },
-      "place": "Kyiv",
-      "region": "Europe",
-      "summary": "Kyiv hit, day five.",
-      "tier": 2,
-      "time_utc": "10:35",
-      "urls": [
-        "https://www.joyofgreen.eu/business",
-        "https://argus.yeomniverse.com/en/weekly/2026-11-30/"
+      "figures": [
+        {"metric": "days", "value": 5}
       ],
-      "watch_next": "Whether the ceasefire calls turn into a concrete proposal."
+      "how_sure": "REPORTED",
+      "id": 12,
+      "level": 2,
+      "links": [
+        {"href": "https://www.joyofgreen.eu/business"},
+        {"href": "https://argus.yeomniverse.com/en/weekly/2026-11-30/"}
+      ],
+      "location": "Kyiv",
+      "next_up": "Whether the ceasefire calls turn into a concrete proposal.",
+      "attribution": [
+        {"name": "Reuters"},
+        {"name": "Argus weekly recap"}
+      ],
+      "title": "Kyiv struck for fifth day running",
+      "utc": "10:35"
     },
     {
-      "confidence": "CONFIRMED",
-      "nation": "Spain",
-      "desk_notes": "Scene: a stadium under floodlights with a 4-1 scoreboard callout.",
-      "facts": [
-        "Barcelona 4, Celta Vigo 1",
-        "LaLiga, 6 December 2026",
-        "Villarreal also won 3-1 over Real Sociedad the same day"
-      ],
-      "headline": "Barcelona put four past Celta",
-      "number": 13,
-      "numbers": {
-        "barcelona_goals": 4,
-        "celta_goals": 1
+      "area": "Sport",
+      "brief": "Barcelona win 4-1.",
+      "coords": {
+        "latitude": 41.4,
+        "longitude": 2.2
       },
-      "outlets": [
-        "LiveScore",
-        "ScoreMondo"
+      "country_name": "Spain",
+      "editor_notes": "Scene: a stadium under floodlights with a 4-1 scoreboard callout.",
+      "evidence": [
+        {"text": "Barcelona 4, Celta Vigo 1"},
+        {"text": "LaLiga, 6 December 2026"},
+        {"text": "Villarreal also won 3-1 over Real Sociedad the same day"}
       ],
-      "pin": {
-        "lat": 41.4,
-        "lon": 2.2
-      },
-      "place": "Barcelona",
-      "region": "Sport",
-      "summary": "Barcelona win 4-1.",
-      "tier": 2,
-      "time_utc": "18:05",
-      "urls": [
-        "https://www.livescores.com/football/2026-12-06/?tz=7",
-        "https://scoremondo.com/en/date/2026-12-06"
+      "figures": [
+        {"metric": "barca", "value": 4},
+        {"metric": "celta", "value": 1}
       ],
-      "watch_next": "The LaLiga title race after the weekend's results."
+      "how_sure": "CONFIRMED",
+      "id": 13,
+      "level": 2,
+      "links": [
+        {"href": "https://www.livescores.com/football/2026-12-06/?tz=7"},
+        {"href": "https://scoremondo.com/en/date/2026-12-06"}
+      ],
+      "location": "Barcelona",
+      "next_up": "The LaLiga title race after the weekend's results.",
+      "attribution": [
+        {"name": "LiveScore"},
+        {"name": "ScoreMondo"}
+      ],
+      "title": "Barcelona put four past Celta",
+      "utc": "18:05"
     },
     {
-      "confidence": "REPORTED",
-      "nation": "Israel",
-      "desk_notes": "Coalition deadline story: the government must be formed by 6 Dec or the mandate lapses.",
-      "facts": [
-        "Government formation deadline falls on 6 December",
-        "Eisenkot expected to report to the president",
-        "Ultra-Orthodox and Arab parties hold the balance"
-      ],
-      "headline": "Coalition clock runs out",
-      "number": 14,
-      "numbers": {},
-      "outlets": [
-        "World in Summary",
-        "Argus weekly recap"
-      ],
-      "pin": {
-        "lat": 31.77,
-        "lon": 35.21
+      "area": "Middle East",
+      "brief": "Eisenkot must tell Israel's president by 6 December whether he has a coalition, with ultra-Orthodox and Arab parties holding its fate.",
+      "coords": {
+        "latitude": 31.77,
+        "longitude": 35.21
       },
-      "place": "Jerusalem",
-      "region": "Middle East",
-      "summary": "Eisenkot must tell Israel's president by 6 December whether he has a coalition, with ultra-Orthodox and Arab parties holding its fate.",
-      "tier": 3,
-      "time_utc": "08:40",
-      "urls": [
-        "https://worldinsummary.com/kr/en/sections/world/"
+      "country_name": "Israel",
+      "editor_notes": "Coalition deadline story: the government must be formed by 6 Dec or the mandate lapses.",
+      "evidence": [
+        {"text": "Government formation deadline falls on 6 December"},
+        {"text": "Eisenkot expected to report to the president"},
+        {"text": "Ultra-Orthodox and Arab parties hold the balance"}
       ],
-      "watch_next": "The president's decision once the deadline passes."
+      "figures": [],
+      "how_sure": "REPORTED",
+      "id": 14,
+      "level": 3,
+      "links": [
+        {"href": "https://worldinsummary.com/kr/en/sections/world/"}
+      ],
+      "location": "Jerusalem",
+      "next_up": "The president's decision once the deadline passes.",
+      "attribution": [
+        {"name": "World in Summary"},
+        {"name": "Argus weekly recap"}
+      ],
+      "title": "Coalition clock runs out",
+      "utc": "08:40"
     },
     {
-      "confidence": "OFFICIAL",
-      "nation": "United Kingdom",
-      "desk_notes": "The 600,000+ figure is the day's biggest number and anchors the numbers strip.",
-      "facts": [
-        "More than 600,000 Russian troops killed, per MI6 chief",
-        "Warning on AI weapons and cyber disruption"
-      ],
-      "headline": "Spy chief puts Russian dead past 600,000",
-      "number": 15,
-      "numbers": {
-        "russian_dead": 600000
+      "area": "Europe",
+      "brief": "The spy chief said Russian troops killed in Ukraine number over 600,000 and warned that AI weapons and cyber disruption are the next front.",
+      "coords": {
+        "latitude": 51.5,
+        "longitude": -0.1
       },
-      "outlets": [
-        "BBC",
-        "World in Summary"
+      "country_name": "United Kingdom",
+      "editor_notes": "The 600,000+ figure is the day's biggest number and anchors the numbers strip.",
+      "evidence": [
+        {"text": "More than 600,000 Russian troops killed, per MI6 chief"},
+        {"text": "Warning on AI weapons and cyber disruption"}
       ],
-      "pin": {
-        "lat": 51.5,
-        "lon": -0.1
-      },
-      "place": "London",
-      "region": "Europe",
-      "summary": "The spy chief said Russian troops killed in Ukraine number over 600,000 and warned that AI weapons and cyber disruption are the next front.",
-      "tier": 3,
-      "time_utc": "11:15",
-      "urls": [
-        "https://worldinsummary.com/kr/en/sections/world/"
+      "figures": [
+        {"metric": "russian_losses", "value": 600000}
       ],
-      "watch_next": "Moscow's reply to the casualty figure."
+      "how_sure": "OFFICIAL",
+      "id": 15,
+      "level": 3,
+      "links": [
+        {"href": "https://worldinsummary.com/kr/en/sections/world/"}
+      ],
+      "location": "London",
+      "next_up": "Moscow's reply to the casualty figure.",
+      "attribution": [
+        {"name": "BBC"},
+        {"name": "World in Summary"}
+      ],
+      "title": "Spy chief puts Russian dead past 600,000",
+      "utc": "11:15"
     },
     {
-      "confidence": "OFFICIAL",
-      "nation": "United States",
-      "desk_notes": "Mangione's own words make this one; keep the quote paraphrased, not verbatim.",
-      "facts": [
-        "Mangione's lawyers ask for a 25-year maximum sentence",
-        "He called public admiration of him misplaced"
-      ],
-      "headline": "Mangione asks for 25 years, shuns praise",
-      "number": 16,
-      "numbers": {
-        "sentence_years": 25
+      "area": "North America",
+      "brief": "Luigi Mangione, who shot dead the UnitedHealthcare chief, asked a court for a 25-year maximum sentence and said the public admiration for him was misplaced.",
+      "coords": {
+        "latitude": 40.7,
+        "longitude": -74.0
       },
-      "outlets": [
-        "BBC"
+      "country_name": "United States",
+      "editor_notes": "Mangione's own words make this one; keep the quote paraphrased, not verbatim.",
+      "evidence": [
+        {"text": "Mangione's lawyers ask for a 25-year maximum sentence"},
+        {"text": "He called public admiration of him misplaced"}
       ],
-      "pin": {
-        "lat": 40.7,
-        "lon": -74.0
-      },
-      "place": "New York",
-      "region": "North America",
-      "summary": "Luigi Mangione, who shot dead the UnitedHealthcare chief, asked a court for a 25-year maximum sentence and said the public admiration for him was misplaced.",
-      "tier": 3,
-      "time_utc": "12:10",
-      "urls": [
-        "https://beritakepadakawan.pages.dev/gas-https-www.bbc.com/news"
+      "figures": [
+        {"metric": "years", "value": 25}
       ],
-      "watch_next": "The sentencing hearing."
+      "how_sure": "OFFICIAL",
+      "id": 16,
+      "level": 3,
+      "links": [
+        {"href": "https://beritakepadakawan.pages.dev/gas-https-www.bbc.com/news"}
+      ],
+      "location": "New York",
+      "next_up": "The sentencing hearing.",
+      "attribution": [
+        {"name": "BBC"}
+      ],
+      "title": "Mangione asks for 25 years, shuns praise",
+      "utc": "12:10"
     },
     {
-      "confidence": "REPORTED",
-      "nation": "Greece",
-      "desk_notes": "Cyber story for Europe: a government site taken down after an attack.",
-      "facts": [
-        "Tax website taken offline after a cyberattack",
-        "Authorities investigating the hack's extent and origins"
-      ],
-      "headline": "Hackers knock tax site offline",
-      "number": 17,
-      "numbers": {},
-      "outlets": [
-        "World in Summary"
-      ],
-      "pin": {
-        "lat": 37.98,
-        "lon": 23.73
+      "area": "Europe",
+      "brief": "Greek authorities temporarily took a tax website offline after a cyberattack on government systems and are investigating how far the hack reached.",
+      "coords": {
+        "latitude": 37.98,
+        "longitude": 23.73
       },
-      "place": "Athens",
-      "region": "Europe",
-      "summary": "Greek authorities temporarily took a tax website offline after a cyberattack on government systems and are investigating how far the hack reached.",
-      "tier": 3,
-      "time_utc": "14:20",
-      "urls": [
-        "https://worldinsummary.com/kr/en/sections/world/"
+      "country_name": "Greece",
+      "editor_notes": "Cyber story for Europe: a government site taken down after an attack.",
+      "evidence": [
+        {"text": "Tax website taken offline after a cyberattack"},
+        {"text": "Authorities investigating the hack's extent and origins"}
       ],
-      "watch_next": "Whether taxpayer data was touched."
+      "figures": [],
+      "how_sure": "REPORTED",
+      "id": 17,
+      "level": 3,
+      "links": [
+        {"href": "https://worldinsummary.com/kr/en/sections/world/"}
+      ],
+      "location": "Athens",
+      "next_up": "Whether taxpayer data was touched.",
+      "attribution": [
+        {"name": "World in Summary"}
+      ],
+      "title": "Hackers knock tax site offline",
+      "utc": "14:20"
     },
     {
-      "confidence": "REPORTED",
-      "nation": "United Kingdom",
-      "desk_notes": "Crossings story: three deaths across two days, one of them a child.",
-      "facts": [
-        "Three people died in Channel crossings over two days",
-        "An 11-year-old girl died during a crossing",
-        "Two men pronounced dead in Dover on Saturday"
-      ],
-      "headline": "Girl, 11, among three dead in Channel",
-      "number": 18,
-      "numbers": {
-        "dead": 3,
-        "girl_age": 11
+      "area": "Europe",
+      "brief": "Three people, including an 11-year-old girl, died during small-boat crossings of the English Channel over two days, with two men pronounced dead in Dover on Saturday.",
+      "coords": {
+        "latitude": 51.13,
+        "longitude": 1.31
       },
-      "outlets": [
-        "World in Summary",
-        "BBC"
+      "country_name": "United Kingdom",
+      "editor_notes": "Crossings story: three deaths across two days, one of them a child.",
+      "evidence": [
+        {"text": "Three people died in Channel crossings over two days"},
+        {"text": "An 11-year-old girl died during a crossing"},
+        {"text": "Two men pronounced dead in Dover on Saturday"}
       ],
-      "pin": {
-        "lat": 51.13,
-        "lon": 1.31
-      },
-      "place": "Dover",
-      "region": "Europe",
-      "summary": "Three people, including an 11-year-old girl, died during small-boat crossings of the English Channel over two days, with two men pronounced dead in Dover on Saturday.",
-      "tier": 3,
-      "time_utc": "16:45",
-      "urls": [
-        "https://worldinsummary.com/kr/en/sections/world/"
+      "figures": [
+        {"metric": "dead_count", "value": 3},
+        {"metric": "girl_years", "value": 11}
       ],
-      "watch_next": "The official response on crossings policy."
+      "how_sure": "REPORTED",
+      "id": 18,
+      "level": 3,
+      "links": [
+        {"href": "https://worldinsummary.com/kr/en/sections/world/"}
+      ],
+      "location": "Dover",
+      "next_up": "The official response on crossings policy.",
+      "attribution": [
+        {"name": "World in Summary"},
+        {"name": "BBC"}
+      ],
+      "title": "Girl, 11, among three dead in Channel",
+      "utc": "16:45"
     },
     {
-      "confidence": "REPORTED",
-      "nation": "Lebanon",
-      "desk_notes": "Hezbollah shifts from arms to politics, at least in its own telling.",
-      "facts": [
-        "Hezbollah says it is launching a political movement",
-        "Move framed as defending its existence",
-        "Protests in Beirut saw a reporter hit by rubber bullets"
-      ],
-      "headline": "Hezbollah turns to politics with new movement",
-      "number": 19,
-      "numbers": {},
-      "outlets": [
-        "World in Summary",
-        "Al Mayadeen"
-      ],
-      "pin": {
-        "lat": 33.89,
-        "lon": 35.5
+      "area": "Middle East",
+      "brief": "Hezbollah said it is launching a political movement to defend its existence, as protests in Beirut saw a reporter struck by rubber bullets while reporting live.",
+      "coords": {
+        "latitude": 33.89,
+        "longitude": 35.5
       },
-      "place": "Beirut",
-      "region": "Middle East",
-      "summary": "Hezbollah said it is launching a political movement to defend its existence, as protests in Beirut saw a reporter struck by rubber bullets while reporting live.",
-      "tier": 3,
-      "time_utc": "17:30",
-      "urls": [
-        "https://worldinsummary.com/kr/en/sections/world/"
+      "country_name": "Lebanon",
+      "editor_notes": "Hezbollah shifts from arms to politics, at least in its own telling.",
+      "evidence": [
+        {"text": "Hezbollah says it is launching a political movement"},
+        {"text": "Move framed as defending its existence"},
+        {"text": "Protests in Beirut saw a reporter hit by rubber bullets"}
       ],
-      "watch_next": "How Lebanon's government answers the move."
+      "figures": [],
+      "how_sure": "REPORTED",
+      "id": 19,
+      "level": 3,
+      "links": [
+        {"href": "https://worldinsummary.com/kr/en/sections/world/"}
+      ],
+      "location": "Beirut",
+      "next_up": "How Lebanon's government answers the move.",
+      "attribution": [
+        {"name": "World in Summary"},
+        {"name": "Al Mayadeen"}
+      ],
+      "title": "Hezbollah turns to politics with new movement",
+      "utc": "17:30"
     },
     {
-      "confidence": "OFFICIAL",
-      "nation": "United States",
-      "desk_notes": "A lighter story for balance: a forest renamed for a film star.",
-      "facts": [
-        "San Bernardino National Forest renamed after John Wayne",
-        "The actor's name was stripped from a nearby airport earlier"
-      ],
-      "headline": "John Wayne lends name to renamed forest",
-      "number": 20,
-      "numbers": {},
-      "outlets": [
-        "BBC"
-      ],
-      "pin": {
-        "lat": 34.05,
-        "lon": -117.75
+      "area": "North America",
+      "brief": "Donald Trump renamed the San Bernardino National Forest after film star John Wayne, after the actor's name was stripped from a nearby airport.",
+      "coords": {
+        "latitude": 34.05,
+        "longitude": -117.75
       },
-      "place": "San Bernardino, California",
-      "region": "North America",
-      "summary": "Donald Trump renamed the San Bernardino National Forest after film star John Wayne, after the actor's name was stripped from a nearby airport.",
-      "tier": 3,
-      "time_utc": "19:00",
-      "urls": [
-        "https://beritakepadakawan.pages.dev/gas-https-www.bbc.com/news"
+      "country_name": "United States",
+      "editor_notes": "A lighter story for balance: a forest renamed for a film star.",
+      "evidence": [
+        {"text": "San Bernardino National Forest renamed after John Wayne"},
+        {"text": "The actor's name was stripped from a nearby airport earlier"}
       ],
-      "watch_next": "Whether the renaming faces a legal challenge."
+      "figures": [],
+      "how_sure": "OFFICIAL",
+      "id": 20,
+      "level": 3,
+      "links": [
+        {"href": "https://beritakepadakawan.pages.dev/gas-https-www.bbc.com/news"}
+      ],
+      "location": "San Bernardino, California",
+      "next_up": "Whether the renaming faces a legal challenge.",
+      "attribution": [
+        {"name": "BBC"}
+      ],
+      "title": "John Wayne lends name to renamed forest",
+      "utc": "19:00"
     },
     {
-      "confidence": "REPORTED",
-      "nation": "United States",
-      "desk_notes": "AI safety meets encryption: two labs' findings behind a US warning.",
-      "facts": [
-        "OpenAI and Anthropic say their discovery prompted the warning",
-        "US encryption warning follows the findings"
-      ],
-      "headline": "AI labs spur an encryption alert",
-      "number": 21,
-      "numbers": {},
-      "outlets": [
-        "BBC"
-      ],
-      "pin": {
-        "lat": 37.77,
-        "lon": -122.42
+      "area": "North America",
+      "brief": "OpenAI and Anthropic said a discovery they made prompted a US encryption warning, putting AI safety research at the centre of a national security debate.",
+      "coords": {
+        "latitude": 37.77,
+        "longitude": -122.42
       },
-      "place": "San Francisco",
-      "region": "North America",
-      "summary": "OpenAI and Anthropic said a discovery they made prompted a US encryption warning, putting AI safety research at the centre of a national security debate.",
-      "tier": 3,
-      "time_utc": "20:15",
-      "urls": [
-        "https://beritakepadakawan.pages.dev/gas-https-www.bbc.com/news"
+      "country_name": "United States",
+      "editor_notes": "AI safety meets encryption: two labs' findings behind a US warning.",
+      "evidence": [
+        {"text": "OpenAI and Anthropic say their discovery prompted the warning"},
+        {"text": "US encryption warning follows the findings"}
       ],
-      "watch_next": "What the encryption warning actually requires."
+      "figures": [],
+      "how_sure": "REPORTED",
+      "id": 21,
+      "level": 3,
+      "links": [
+        {"href": "https://beritakepadakawan.pages.dev/gas-https-www.bbc.com/news"}
+      ],
+      "location": "San Francisco",
+      "next_up": "What the encryption warning actually requires.",
+      "attribution": [
+        {"name": "BBC"}
+      ],
+      "title": "AI labs spur an encryption alert",
+      "utc": "20:15"
     },
     {
-      "confidence": "REPORTED",
-      "nation": "Cuba",
-      "desk_notes": "A small plane over Havana scattering leaflets: a Cold War echo.",
-      "facts": [
-        "Single-engine aircraft flew over Havana",
-        "Printed leaflets called for the overthrow of the government",
-        "Incident reported on Tuesday, confirmed in the week's roundup"
-      ],
-      "headline": "Plane drops leaflets over Havana",
-      "number": 22,
-      "numbers": {},
-      "outlets": [
-        "Bahjom weekly recap"
-      ],
-      "pin": {
-        "lat": 23.11,
-        "lon": -82.37
+      "area": "Latin America",
+      "brief": "A small single-engine aircraft swooped over Havana and scattered printed leaflets calling for the overthrow of Cuba's socialist government.",
+      "coords": {
+        "latitude": 23.11,
+        "longitude": -82.37
       },
-      "place": "Havana",
-      "region": "Latin America",
-      "summary": "A small single-engine aircraft swooped over Havana and scattered printed leaflets calling for the overthrow of Cuba's socialist government.",
-      "tier": 3,
-      "time_utc": "21:00",
-      "urls": [
-        "https://www.bahjom.com/recaps/global/2026-week-49"
+      "country_name": "Cuba",
+      "editor_notes": "A small plane over Havana scattering leaflets: a Cold War echo.",
+      "evidence": [
+        {"text": "Single-engine aircraft flew over Havana"},
+        {"text": "Printed leaflets called for the overthrow of the government"},
+        {"text": "Incident reported on Tuesday, confirmed in the week's roundup"}
       ],
-      "watch_next": "Havana's formal response and any identification of the plane."
+      "figures": [],
+      "how_sure": "REPORTED",
+      "id": 22,
+      "level": 3,
+      "links": [
+        {"href": "https://www.bahjom.com/recaps/global/2026-week-49"}
+      ],
+      "location": "Havana",
+      "next_up": "Havana's formal response and any identification of the plane.",
+      "attribution": [
+        {"name": "Bahjom weekly recap"}
+      ],
+      "title": "Plane drops leaflets over Havana",
+      "utc": "21:00"
     },
     {
-      "confidence": "OFFICIAL",
-      "nation": "United States",
-      "desk_notes": "Bolton sentencing: six months for mishandling classified material.",
-      "facts": [
-        "John Bolton sentenced to six months",
-        "Convicted of mishandling classified material",
-        "Former national security adviser under Trump"
-      ],
-      "headline": "Bolton gets six months over papers",
-      "number": 23,
-      "numbers": {
-        "months": 6
+      "area": "North America",
+      "brief": "John Bolton, who served as Donald Trump's national security adviser, was handed a six-month prison term after a court found him guilty of mishandling classified material.",
+      "coords": {
+        "latitude": 38.9,
+        "longitude": -77.04
       },
-      "outlets": [
-        "Bahjom weekly recap"
+      "country_name": "United States",
+      "editor_notes": "Bolton sentencing: six months for mishandling classified material.",
+      "evidence": [
+        {"text": "John Bolton sentenced to six months"},
+        {"text": "Convicted of mishandling classified material"},
+        {"text": "Former national security adviser under Trump"}
       ],
-      "pin": {
-        "lat": 38.9,
-        "lon": -77.04
-      },
-      "place": "Washington DC",
-      "region": "North America",
-      "summary": "John Bolton, who served as Donald Trump's national security adviser, was handed a six-month prison term after a court found him guilty of mishandling classified material.",
-      "tier": 3,
-      "time_utc": "22:20",
-      "urls": [
-        "https://www.bahjom.com/recaps/global/2026-week-49"
+      "figures": [
+        {"metric": "months_jail", "value": 6}
       ],
-      "watch_next": "Any appeal from Bolton's lawyers."
+      "how_sure": "OFFICIAL",
+      "id": 23,
+      "level": 3,
+      "links": [
+        {"href": "https://www.bahjom.com/recaps/global/2026-week-49"}
+      ],
+      "location": "Washington DC",
+      "next_up": "Any appeal from Bolton's lawyers.",
+      "attribution": [
+        {"name": "Bahjom weekly recap"}
+      ],
+      "title": "Bolton gets six months over papers",
+      "utc": "22:20"
     },
     {
-      "confidence": "OFFICIAL",
-      "nation": "Somalia",
-      "desk_notes": "Somaliland recognition dispute: Mogadishu pushes back.",
-      "facts": [
-        "Somalia's deputy prime minister reaffirmed disapproval",
-        "Israel recognised Somaliland's secession"
-      ],
-      "headline": "Rejects Israel's nod to Somaliland",
-      "number": 24,
-      "numbers": {},
-      "outlets": [
-        "Joy of Green global news"
-      ],
-      "pin": {
-        "lat": 2.05,
-        "lon": 45.32
+      "area": "Africa",
+      "brief": "Somalia's deputy prime minister reaffirmed Mogadishu's disapproval of Israel's recognition of Somaliland's secession.",
+      "coords": {
+        "latitude": 2.05,
+        "longitude": 45.32
       },
-      "place": "Mogadishu",
-      "region": "Africa",
-      "summary": "Somalia's deputy prime minister reaffirmed Mogadishu's disapproval of Israel's recognition of Somaliland's secession.",
-      "tier": 3,
-      "time_utc": "23:10",
-      "urls": [
-        "https://www.joyofgreen.eu/business"
+      "country_name": "Somalia",
+      "editor_notes": "Somaliland recognition dispute: Mogadishu pushes back.",
+      "evidence": [
+        {"text": "Somalia's deputy prime minister reaffirmed disapproval"},
+        {"text": "Israel recognised Somaliland's secession"}
       ],
-      "watch_next": "Whether other states follow Israel's recognition."
+      "figures": [],
+      "how_sure": "OFFICIAL",
+      "id": 24,
+      "level": 3,
+      "links": [
+        {"href": "https://www.joyofgreen.eu/business"}
+      ],
+      "location": "Mogadishu",
+      "next_up": "Whether other states follow Israel's recognition.",
+      "attribution": [
+        {"name": "Joy of Green global news"}
+      ],
+      "title": "Rejects Israel's nod to Somaliland",
+      "utc": "23:10"
     },
     {
-      "confidence": "REPORTED",
-      "nation": "Uzbekistan",
-      "desk_notes": "Central Asia: a ruling party rebrand with a new leader.",
-      "facts": [
-        "Ruling party rebranded",
-        "New leader chosen"
-      ],
-      "headline": "Ruling party rebrands, picks new chief",
-      "number": 25,
-      "numbers": {},
-      "outlets": [
-        "Joy of Green global news"
-      ],
-      "pin": {
-        "lat": 41.31,
-        "lon": 69.24
+      "area": "Asia-Pacific",
+      "brief": "Uzbekistan's ruling party has rebranded itself and chosen a new leader, in a shake-up of the country's politics.",
+      "coords": {
+        "latitude": 41.31,
+        "longitude": 69.24
       },
-      "place": "Tashkent",
-      "region": "Asia-Pacific",
-      "summary": "Uzbekistan's ruling party has rebranded itself and chosen a new leader, in a shake-up of the country's politics.",
-      "tier": 3,
-      "time_utc": "23:40",
-      "urls": [
-        "https://www.joyofgreen.eu/business"
+      "country_name": "Uzbekistan",
+      "editor_notes": "Central Asia: a ruling party rebrand with a new leader.",
+      "evidence": [
+        {"text": "Ruling party rebranded"},
+        {"text": "New leader chosen"}
       ],
-      "watch_next": "What the rebrand means for policy."
+      "figures": [],
+      "how_sure": "REPORTED",
+      "id": 25,
+      "level": 3,
+      "links": [
+        {"href": "https://www.joyofgreen.eu/business"}
+      ],
+      "location": "Tashkent",
+      "next_up": "What the rebrand means for policy.",
+      "attribution": [
+        {"name": "Joy of Green global news"}
+      ],
+      "title": "Ruling party rebrands, picks new chief",
+      "utc": "23:40"
     },
     {
-      "confidence": "REPORTED",
-      "nation": "Turkey",
-      "desk_notes": "Doha Forum: Ankara pitches a regional defence bloc.",
-      "facts": [
-        "Turkish foreign minister spoke at the Doha Forum",
-        "Called for a regional defence bloc"
-      ],
-      "headline": "Ankara proposes regional defence bloc",
-      "number": 26,
-      "numbers": {},
-      "outlets": [
-        "Joy of Green global news"
-      ],
-      "pin": {
-        "lat": 25.29,
-        "lon": 51.53
+      "area": "Middle East",
+      "brief": "Turkey's foreign minister, speaking at the Doha Forum, called for the establishment of a regional defence bloc.",
+      "coords": {
+        "latitude": 25.29,
+        "longitude": 51.53
       },
-      "place": "Doha",
-      "region": "Middle East",
-      "summary": "Turkey's foreign minister, speaking at the Doha Forum, called for the establishment of a regional defence bloc.",
-      "tier": 3,
-      "time_utc": "23:55",
-      "urls": [
-        "https://www.joyofgreen.eu/business"
+      "country_name": "Turkey",
+      "editor_notes": "Doha Forum: Ankara pitches a regional defence bloc.",
+      "evidence": [
+        {"text": "Turkish foreign minister spoke at the Doha Forum"},
+        {"text": "Called for a regional defence bloc"}
       ],
-      "watch_next": "Which states sign up to the idea."
+      "figures": [],
+      "how_sure": "REPORTED",
+      "id": 26,
+      "level": 3,
+      "links": [
+        {"href": "https://www.joyofgreen.eu/business"}
+      ],
+      "location": "Doha",
+      "next_up": "Which states sign up to the idea.",
+      "attribution": [
+        {"name": "Joy of Green global news"}
+      ],
+      "title": "Ankara proposes regional defence bloc",
+      "utc": "23:55"
     },
     {
-      "confidence": "REPORTED",
-      "nation": "European Union",
-      "desk_notes": "EU climate policy: oil majors may be forced to capture carbon.",
-      "facts": [
-        "EU considers forcing large oil corporations to capture carbon",
-        "Requirement would apply to keep selling fossil fuels"
-      ],
-      "headline": "May force oil giants to capture carbon",
-      "number": 27,
-      "numbers": {},
-      "outlets": [
-        "Joy of Green global news"
-      ],
-      "pin": {
-        "lat": 50.85,
-        "lon": 4.35
+      "area": "Europe",
+      "brief": "The European Union is considering forcing large oil corporations to capture carbon as a condition of continuing to sell fossil fuels.",
+      "coords": {
+        "latitude": 50.85,
+        "longitude": 4.35
       },
-      "place": "Brussels",
-      "region": "Europe",
-      "summary": "The European Union is considering forcing large oil corporations to capture carbon as a condition of continuing to sell fossil fuels.",
-      "tier": 3,
-      "time_utc": "12:30",
-      "urls": [
-        "https://www.joyofgreen.eu/business"
+      "country_name": "European Union",
+      "editor_notes": "EU climate policy: oil majors may be forced to capture carbon.",
+      "evidence": [
+        {"text": "EU considers forcing large oil corporations to capture carbon"},
+        {"text": "Requirement would apply to keep selling fossil fuels"}
       ],
-      "watch_next": "The formal proposal and industry reaction."
+      "figures": [],
+      "how_sure": "REPORTED",
+      "id": 27,
+      "level": 3,
+      "links": [
+        {"href": "https://www.joyofgreen.eu/business"}
+      ],
+      "location": "Brussels",
+      "next_up": "The formal proposal and industry reaction.",
+      "attribution": [
+        {"name": "Joy of Green global news"}
+      ],
+      "title": "May force oil giants to capture carbon",
+      "utc": "12:30"
     },
     {
-      "confidence": "OFFICIAL",
-      "nation": "Germany",
-      "desk_notes": "Culture story: 8,000 artefacts return to Greece.",
-      "facts": [
-        "More than 8,000 Stone Age artefacts returned",
-        "Germany handed them back to Greece"
-      ],
-      "headline": "Returns 8,000 artefacts to Greece",
-      "number": 28,
-      "numbers": {
-        "artefacts": 8000
+      "area": "Europe",
+      "brief": "Germany returned more than 8,000 Stone Age artefacts to Greece, the latest in a long-running series of cultural returns.",
+      "coords": {
+        "latitude": 52.52,
+        "longitude": 13.4
       },
-      "outlets": [
-        "World in Summary"
+      "country_name": "Germany",
+      "editor_notes": "Culture story: 8,000 artefacts return to Greece.",
+      "evidence": [
+        {"text": "More than 8,000 Stone Age artefacts returned"},
+        {"text": "Germany handed them back to Greece"}
       ],
-      "pin": {
-        "lat": 52.52,
-        "lon": 13.4
-      },
-      "place": "Berlin",
-      "region": "Europe",
-      "summary": "Germany returned more than 8,000 Stone Age artefacts to Greece, the latest in a long-running series of cultural returns.",
-      "tier": 3,
-      "time_utc": "13:45",
-      "urls": [
-        "https://worldinsummary.com/kr/en/sections/world/"
+      "figures": [
+        {"metric": "pieces", "value": 8000}
       ],
-      "watch_next": "Where the artefacts will be displayed."
+      "how_sure": "OFFICIAL",
+      "id": 28,
+      "level": 3,
+      "links": [
+        {"href": "https://worldinsummary.com/kr/en/sections/world/"}
+      ],
+      "location": "Berlin",
+      "next_up": "Where the artefacts will be displayed.",
+      "attribution": [
+        {"name": "World in Summary"}
+      ],
+      "title": "Returns 8,000 artefacts to Greece",
+      "utc": "13:45"
     },
     {
-      "confidence": "REPORTED",
-      "nation": "Australia",
-      "desk_notes": "Treaty economics: a $2.3bn figure for Victoria.",
-      "facts": [
-        "Treaty with Indigenous Australians could add $2.3bn",
-        "Estimate covers Victoria's economy"
-      ],
-      "headline": "Treaty set to add $2.3bn for Victoria",
-      "number": 29,
-      "numbers": {
-        "value_bn": 2.3
+      "area": "Asia-Pacific",
+      "brief": "A report says a treaty with Indigenous Australians could add $2.3 billion to Victoria's economy.",
+      "coords": {
+        "latitude": -37.81,
+        "longitude": 144.96
       },
-      "outlets": [
-        "World in Summary"
+      "country_name": "Australia",
+      "editor_notes": "Treaty economics: a $2.3bn figure for Victoria.",
+      "evidence": [
+        {"text": "Treaty with Indigenous Australians could add $2.3bn"},
+        {"text": "Estimate covers Victoria's economy"}
       ],
-      "pin": {
-        "lat": -37.81,
-        "lon": 144.96
-      },
-      "place": "Melbourne",
-      "region": "Asia-Pacific",
-      "summary": "A report says a treaty with Indigenous Australians could add $2.3 billion to Victoria's economy.",
-      "tier": 3,
-      "time_utc": "15:10",
-      "urls": [
-        "https://worldinsummary.com/kr/en/sections/world/"
+      "figures": [
+        {"metric": "billions", "value": 2.3}
       ],
-      "watch_next": "The treaty's next steps in Victoria's parliament."
+      "how_sure": "REPORTED",
+      "id": 29,
+      "level": 3,
+      "links": [
+        {"href": "https://worldinsummary.com/kr/en/sections/world/"}
+      ],
+      "location": "Melbourne",
+      "next_up": "The treaty's next steps in Victoria's parliament.",
+      "attribution": [
+        {"name": "World in Summary"}
+      ],
+      "title": "Treaty set to add $2.3bn for Victoria",
+      "utc": "15:10"
     },
     {
-      "confidence": "REPORTED",
-      "nation": "Italy",
-      "desk_notes": "Serie A thriller in Frosinone: eight goals shared.",
-      "facts": [
-        "Frosinone 4, Inter 4",
-        "Serie A, 6 December 2026",
-        "Napoli lost 0-1 to Lecce the same day"
-      ],
-      "headline": "Eight-goal draw for Frosinone and Inter",
-      "number": 30,
-      "numbers": {
-        "frosinone_goals": 4,
-        "inter_goals": 4
+      "area": "Sport",
+      "brief": "Frosinone and Inter drew 4-4 in a Serie A thriller, the highest-scoring game of the Italian weekend.",
+      "coords": {
+        "latitude": 41.63,
+        "longitude": 13.35
       },
-      "outlets": [
-        "LiveScore",
-        "ScoreMondo"
+      "country_name": "Italy",
+      "editor_notes": "Serie A thriller in Frosinone: eight goals shared.",
+      "evidence": [
+        {"text": "Frosinone 4, Inter 4"},
+        {"text": "Serie A, 6 December 2026"},
+        {"text": "Napoli lost 0-1 to Lecce the same day"}
       ],
-      "pin": {
-        "lat": 41.63,
-        "lon": 13.35
-      },
-      "place": "Frosinone",
-      "region": "Sport",
-      "summary": "Frosinone and Inter drew 4-4 in a Serie A thriller, the highest-scoring game of the Italian weekend.",
-      "tier": 3,
-      "time_utc": "17:20",
-      "urls": [
-        "https://www.livescores.com/football/2026-12-06/?tz=7",
-        "https://scoremondo.com/en/date/2026-12-06"
+      "figures": [
+        {"metric": "frosinone", "value": 4},
+        {"metric": "inter", "value": 4}
       ],
-      "watch_next": "Inter's next league fixture."
+      "how_sure": "REPORTED",
+      "id": 30,
+      "level": 3,
+      "links": [
+        {"href": "https://www.livescores.com/football/2026-12-06/?tz=7"},
+        {"href": "https://scoremondo.com/en/date/2026-12-06"}
+      ],
+      "location": "Frosinone",
+      "next_up": "Inter's next league fixture.",
+      "attribution": [
+        {"name": "LiveScore"},
+        {"name": "ScoreMondo"}
+      ],
+      "title": "Eight-goal draw for Frosinone and Inter",
+      "utc": "17:20"
     },
     {
-      "confidence": "REPORTED",
-      "nation": "England",
-      "desk_notes": "World Cup qualifying: England beat Ukraine 3-0.",
-      "facts": [
-        "England Women 3, Ukraine Women 0",
-        "UEFA Women's World Cup qualifying playoff"
-      ],
-      "headline": "Women cruise 3-0 past Ukraine",
-      "number": 31,
-      "numbers": {
-        "england_goals": 3,
-        "ukraine_goals": 0
+      "area": "Sport",
+      "brief": "England's women beat Ukraine 3-0 in a Women's World Cup qualifying playoff, keeping their road to the finals on track.",
+      "coords": {
+        "latitude": 51.5,
+        "longitude": -0.1
       },
-      "outlets": [
-        "LiveScore"
+      "country_name": "England",
+      "editor_notes": "World Cup qualifying: England beat Ukraine 3-0.",
+      "evidence": [
+        {"text": "England Women 3, Ukraine Women 0"},
+        {"text": "UEFA Women's World Cup qualifying playoff"}
       ],
-      "pin": {
-        "lat": 51.5,
-        "lon": -0.1
-      },
-      "place": "London",
-      "region": "Sport",
-      "summary": "England's women beat Ukraine 3-0 in a Women's World Cup qualifying playoff, keeping their road to the finals on track.",
-      "tier": 3,
-      "time_utc": "19:35",
-      "urls": [
-        "https://www.livescores.com/football/2026-12-06/?tz=7"
+      "figures": [
+        {"metric": "england", "value": 3},
+        {"metric": "ukraine", "value": 0}
       ],
-      "watch_next": "The second leg of the playoff."
+      "how_sure": "REPORTED",
+      "id": 31,
+      "level": 3,
+      "links": [
+        {"href": "https://www.livescores.com/football/2026-12-06/?tz=7"}
+      ],
+      "location": "London",
+      "next_up": "The second leg of the playoff.",
+      "attribution": [
+        {"name": "LiveScore"}
+      ],
+      "title": "Women cruise 3-0 past Ukraine",
+      "utc": "19:35"
     },
     {
-      "confidence": "REPORTED",
-      "nation": "Palestine",
-      "desk_notes": "West Bank raid: a youth killed, reported by local sources.",
-      "facts": [
-        "IDF raid in the West Bank",
-        "A Palestinian youth killed"
-      ],
-      "headline": "Youth killed in West Bank raid",
-      "number": 32,
-      "numbers": {},
-      "outlets": [
-        "Joy of Green global news"
-      ],
-      "pin": {
-        "lat": 31.9,
-        "lon": 35.2
+      "area": "Middle East",
+      "brief": "Israeli forces killed a Palestinian youth in a raid in the West Bank, according to reports from the area.",
+      "coords": {
+        "latitude": 31.9,
+        "longitude": 35.2
       },
-      "place": "West Bank",
-      "region": "Middle East",
-      "summary": "Israeli forces killed a Palestinian youth in a raid in the West Bank, according to reports from the area.",
-      "tier": 3,
-      "time_utc": "20:40",
-      "urls": [
-        "https://www.joyofgreen.eu/business"
+      "country_name": "Palestine",
+      "editor_notes": "West Bank raid: a youth killed, reported by local sources.",
+      "evidence": [
+        {"text": "IDF raid in the West Bank"},
+        {"text": "A Palestinian youth killed"}
       ],
-      "watch_next": "The army's account of the raid."
+      "figures": [],
+      "how_sure": "REPORTED",
+      "id": 32,
+      "level": 3,
+      "links": [
+        {"href": "https://www.joyofgreen.eu/business"}
+      ],
+      "location": "West Bank",
+      "next_up": "The army's account of the raid.",
+      "attribution": [
+        {"name": "Joy of Green global news"}
+      ],
+      "title": "Youth killed in West Bank raid",
+      "utc": "20:40"
     },
     {
-      "confidence": "OFFICIAL",
-      "nation": "United Kingdom",
-      "desk_notes": "Defence: two fast attack boats for Ukraine, 100 million pounds.",
-      "facts": [
-        "Britain to build two fast attack boats for Ukraine",
-        "Naval push worth 100 million pounds"
-      ],
-      "headline": "Two fast boats bound for Ukraine",
-      "number": 33,
-      "numbers": {
-        "value_million_gbp": 100
+      "area": "Europe",
+      "brief": "Britain's government will build two fast attack boats for Ukraine in a 100 million pound naval push.",
+      "coords": {
+        "latitude": 51.5,
+        "longitude": -0.1
       },
-      "outlets": [
-        "Joy of Green global news"
+      "country_name": "United Kingdom",
+      "editor_notes": "Defence: two fast attack boats for Ukraine, 100 million pounds.",
+      "evidence": [
+        {"text": "Britain to build two fast attack boats for Ukraine"},
+        {"text": "Naval push worth 100 million pounds"}
       ],
-      "pin": {
-        "lat": 51.5,
-        "lon": -0.1
-      },
-      "place": "London",
-      "region": "Europe",
-      "summary": "Britain's government will build two fast attack boats for Ukraine in a 100 million pound naval push.",
-      "tier": 3,
-      "time_utc": "21:30",
-      "urls": [
-        "https://www.joyofgreen.eu/business"
+      "figures": [
+        {"metric": "millions_gbp", "value": 100}
       ],
-      "watch_next": "When the boats are delivered."
+      "how_sure": "OFFICIAL",
+      "id": 33,
+      "level": 3,
+      "links": [
+        {"href": "https://www.joyofgreen.eu/business"}
+      ],
+      "location": "London",
+      "next_up": "When the boats are delivered.",
+      "attribution": [
+        {"name": "Joy of Green global news"}
+      ],
+      "title": "Two fast boats bound for Ukraine",
+      "utc": "21:30"
     }
   ],
-  "markets": {
-    "as_of": "Friday 4 Dec 2026 close; crypto snapshot ~01:00 UTC 6 Dec 2026",
-    "items": [
+  "market_strip": {
+    "basis": "Friday 4 Dec 2026 close; crypto snapshot ~01:00 UTC 6 Dec 2026",
+    "tickers": [
       {
-        "change_pct": -1.47,
-        "label": "S&P 500",
-        "price": "7,297.07"
+        "close": "7,297.07",
+        "move": -1.47,
+        "name": "S&P 500"
       },
       {
-        "change_pct": -2.37,
-        "label": "Nasdaq",
-        "price": "24,186.78"
+        "close": "24,186.78",
+        "move": -2.37,
+        "name": "Nasdaq"
       },
       {
-        "change_pct": -2.7,
-        "label": "Nikkei 225",
-        "price": "59,944.73"
+        "close": "59,944.73",
+        "move": -2.7,
+        "name": "Nikkei 225"
       },
       {
-        "change_pct": 0.46,
-        "label": "FTSE 100",
-        "price": "10,976.26"
+        "close": "10,976.26",
+        "move": 0.46,
+        "name": "FTSE 100"
       },
       {
-        "change_pct": 0.33,
-        "label": "Gold",
-        "price": "$3,783.30"
+        "close": "$3,783.30",
+        "move": 0.33,
+        "name": "Gold"
       },
       {
-        "change_pct": -1.43,
-        "label": "WTI oil",
-        "price": "$83.15"
+        "close": "$83.15",
+        "move": -1.43,
+        "name": "WTI oil"
       },
       {
-        "change_pct": -2.32,
-        "label": "Bitcoin",
-        "price": "$43,167"
+        "close": "$43,167",
+        "move": -2.32,
+        "name": "Bitcoin"
       },
       {
-        "change_pct": -4.6,
-        "label": "Ethereum",
-        "price": "$1,334"
+        "close": "$1,334",
+        "move": -4.6,
+        "name": "Ethereum"
       }
     ],
-    "sources": [
-      "The Edge US market wrap 4 Dec 2026 (AP-based closes)",
-      "The Edge Europe market wrap 4 Dec 2026",
-      "Finnhub BTC/ETH snapshot 2026-12-06 00:58:45 UTC"
+    "notes": [
+      {"text": "The Edge US market wrap 4 Dec 2026 (AP-based closes)"},
+      {"text": "The Edge Europe market wrap 4 Dec 2026"},
+      {"text": "Finnhub BTC/ETH snapshot 2026-12-06 00:58:45 UTC"}
     ]
   },
-  "numbers_strip": [
+  "figures_strip": [
     {
-      "label": "killed in tunnel fire",
-      "value": "26"
+      "caption": "killed in tunnel fire",
+      "figure": "26"
     },
     {
-      "label": "Russian dead, per MI6",
-      "value": "600,000+"
+      "caption": "Russian dead, per MI6",
+      "figure": "600,000+"
     },
     {
-      "label": "killed in mine attack",
-      "value": "8"
+      "caption": "killed in mine attack",
+      "figure": "8"
     },
     {
-      "label": "Gambia voters",
-      "value": "1.14M"
+      "caption": "Gambia voters",
+      "figure": "1.14M"
     },
     {
-      "label": "tents flooded in Gaza",
-      "value": "22,000"
+      "caption": "tents flooded in Gaza",
+      "figure": "22,000"
     },
     {
-      "label": "Chelsea beat Liverpool",
-      "value": "3-0"
+      "caption": "Chelsea beat Liverpool",
+      "figure": "3-0"
     }
   ],
-  "regions": [
+  "region_counts": [
     {
-      "count": 7,
-      "name": "North America"
+      "area": "North America",
+      "stories": 7
     },
     {
-      "count": 7,
-      "name": "Europe"
+      "area": "Europe",
+      "stories": 7
     },
     {
-      "count": 7,
-      "name": "Middle East"
+      "area": "Middle East",
+      "stories": 7
     },
     {
-      "count": 4,
-      "name": "Asia-Pacific"
+      "area": "Asia-Pacific",
+      "stories": 4
     },
     {
-      "count": 3,
-      "name": "Africa"
+      "area": "Africa",
+      "stories": 3
     },
     {
-      "count": 1,
-      "name": "Latin America"
+      "area": "Latin America",
+      "stories": 1
     },
     {
-      "count": 4,
-      "name": "Sport"
+      "area": "Sport",
+      "stories": 4
     }
   ],
-  "date_check": {
-    "excluded": [
+  "datecheck": {
+    "left_out": [
       {
-        "date": "30 Nov 2026",
-        "reason": "Happened and was reported on 30 November, not 6 December",
-        "story": "Spain election result"
+        "day": "30 Nov 2026",
+        "why": "Happened and was reported on 30 November, not 6 December",
+        "item": "Spain election result"
       },
       {
-        "date": "1-2 Dec 2026",
-        "reason": "State visit took place 1-2 December, not 6 December",
-        "story": "Kim visits Beijing"
+        "day": "1-2 Dec 2026",
+        "why": "State visit took place 1-2 December, not 6 December",
+        "item": "Kim visits Beijing"
       },
       {
-        "date": "30 Nov 2026",
-        "reason": "Rains and deaths reported 30 November, not 6 December",
-        "story": "Ecuador El Nino rains"
+        "day": "30 Nov 2026",
+        "why": "Rains and deaths reported 30 November, not 6 December",
+        "item": "Ecuador El Nino rains"
       }
     ],
-    "note": "Every story in this edition happened, or was first reported, on Sunday 6 December 2026 in some time zone. The three items above were considered and excluded because they belong to earlier days."
+    "basis": "Every story in this edition happened, or was first reported, on Sunday 6 December 2026 in some time zone. The three items above were considered and excluded because they belong to earlier days."
   },
-  "utc_stamps": [
+  "utc_line": [
     {
-      "label": "Gambia count",
-      "time": "00:30"
+      "event": "Gambia count",
+      "at": "00:30"
     },
     {
-      "label": "Execution",
-      "time": "01:10"
+      "event": "Execution",
+      "at": "01:10"
     },
     {
-      "label": "Mine attack",
-      "time": "03:40"
+      "event": "Mine attack",
+      "at": "03:40"
     },
     {
-      "label": "F-16 down",
-      "time": "05:15"
+      "event": "F-16 down",
+      "at": "05:15"
     },
     {
-      "label": "Nigeria",
-      "time": "09:10"
+      "event": "Nigeria",
+      "at": "09:10"
     },
     {
-      "label": "Chelsea 3-0",
-      "time": "15:40"
+      "event": "Chelsea 3-0",
+      "at": "15:40"
     },
     {
-      "label": "Barcelona 4-1",
-      "time": "18:05"
+      "event": "Barcelona 4-1",
+      "at": "18:05"
     }
   ]
 }

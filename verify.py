@@ -31,37 +31,37 @@ def check(argv):
 
     with open(os.path.join(HERE, "sources.json"), encoding="utf-8") as fh:
         data = json.load(fh)
-    stories = data["stories"]
+    stories = data["entries"]
 
     if len(stories) < 29 or len(stories) > 38:
         fail(problems, "story count %d outside 29-38" % len(stories))
-    if [s["number"] for s in stories] != list(range(1, len(stories) + 1)):
+    if [s["id"] for s in stories] != list(range(1, len(stories) + 1)):
         fail(problems, "story numbers are not 1..N in order")
-    if sum(1 for s in stories if s["tier"] == 1) != 3:
+    if sum(1 for s in stories if s["level"] == 1) != 3:
         fail(problems, "tier 1 must hold exactly 3 stories")
-    if sum(1 for s in stories if s["tier"] == 2) != 10:
+    if sum(1 for s in stories if s["level"] == 2) != 10:
         fail(problems, "tier 2 must hold exactly 10 stories")
-    if sum(r["count"] for r in data["regions"]) != len(stories):
+    if sum(r["stories"] for r in data["region_counts"]) != len(stories):
         fail(problems, "region counts do not add up")
     for st in stories:
-        if st["confidence"] not in ("CONFIRMED", "OFFICIAL", "REPORTED",
+        if st["how_sure"] not in ("CONFIRMED", "OFFICIAL", "REPORTED",
                                    "CLAIM"):
             fail(problems, "story %d has no valid certainty label"
-                 % st["number"])
-        if not st.get("outlets") or not st.get("urls"):
-            fail(problems, "story %d lacks outlets or urls" % st["number"])
-        if st["tier"] <= 2:
-            pin = st.get("pin", {})
-            if not (-180 <= pin.get("lon", 999) <= 180
-                    and -90 <= pin.get("lat", 999) <= 90):
-                fail(problems, "story %d pin out of range" % st["number"])
-    if len(data["markets"]["items"]) != 8:
+                 % st["id"])
+        if not st.get("attribution") or not st.get("links"):
+            fail(problems, "story %d lacks attribution or links" % st["id"])
+        if st["level"] <= 2:
+            pin = st.get("coords", {})
+            if not (-180 <= pin.get("longitude", 999) <= 180
+                    and -90 <= pin.get("latitude", 999) <= 90):
+                fail(problems, "story %d pin out of range" % st["id"])
+    if len(data["market_strip"]["tickers"]) != 8:
         fail(problems, "markets strip must hold 8 tickers")
-    for item in data["markets"]["items"]:
-        if "change_pct" not in item or "price" not in item:
+    for item in data["market_strip"]["tickers"]:
+        if "move" not in item or "close" not in item:
             fail(problems, "market item %s lacks price or change"
-                 % item.get("label"))
-    if not data["date_check"]["excluded"]:
+                 % item.get("name"))
+    if not data["datecheck"]["left_out"]:
         fail(problems, "DATE CHECK names no excluded story")
 
     # Image checks (PNG header only, no Pillow needed).

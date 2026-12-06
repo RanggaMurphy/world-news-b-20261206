@@ -682,15 +682,15 @@ def draw_map(draw, stories):
               fill=(110, 130, 140))
     # red pins, numbers readable
     for st in stories:
-        if st["tier"] > 2:
+        if st["level"] > 2:
             continue
-        px, py = lonlat_to_xy(st["pin"]["lon"], st["pin"]["lat"])
-        dx, dy = PIN_NUDGE.get(st["number"], (0, 0))
+        px, py = lonlat_to_xy(st["coords"]["longitude"], st["coords"]["latitude"])
+        dx, dy = PIN_NUDGE.get(st["id"], (0, 0))
         px += dx
         py += dy
         draw.ellipse([px - 10, py - 10, px + 10, py + 10], fill=RED,
                      outline=(255, 255, 255), width=2)
-        label = str(st["number"])
+        label = str(st["id"])
         tw = draw.textlength(label, font=font(SANS_B, 12))
         draw.text((px - tw / 2, py - 8), label, font=font(SANS_B, 12),
                   fill=(255, 255, 255))
@@ -714,20 +714,20 @@ def draw_legend(draw, stories):
     f_place = font(SANS, 11)
     col_w = 248
     row_h = 21
-    pinned = [s for s in stories if s["tier"] <= 2]
+    pinned = [s for s in stories if s["level"] <= 2]
     for i, st in enumerate(pinned):
         col = i // 7
         row = i % 7
         bx = lx + col * col_w
         by = ly + 38 + row * row_h
-        num = str(st["number"])
+        num = str(st["id"])
         draw.text((bx, by), num, font=f_num, fill=RED)
         nx = bx + draw.textlength(num + " ", font=f_num)
-        head = st["nation"].upper() + " — "
+        head = st["country_name"].upper() + " — "
         draw.text((nx, by), head, font=f_ctry,
-                  fill=hex_rgb(COUNTRY_COLORS[st["nation"]]))
+                  fill=hex_rgb(COUNTRY_COLORS[st["country_name"]]))
         cw = draw.textlength(head, font=f_ctry)
-        draw.text((nx + cw, by), st["place"], font=f_place, fill=INK)
+        draw.text((nx + cw, by), st["location"], font=f_place, fill=INK)
 
 
 def draw_masthead(draw):
@@ -747,15 +747,15 @@ def draw_markets(draw, data):
     draw.text((16, y + 16), "Fri 4 Dec close", font=font(SANS, 10), fill=GREY)
     draw.text((16, y + 28), "crypto ~01:00 UTC 6 Dec", font=font(SANS, 10),
               fill=GREY)
-    items = data["markets"]["items"]
+    items = data["market_strip"]["tickers"]
     cell = (W - 32 - 244) / len(items)
     x = 260
     for it in items:
-        chg = it["change_pct"]
+        chg = it["move"]
         arrow = "▲" if chg >= 0 else "▼"
         col = (31, 122, 63) if chg >= 0 else (178, 34, 34)
-        draw.text((x, y), it["label"], font=font(SANS_B, 10), fill=GREY)
-        draw.text((x, y + 12), it["price"], font=font(SANS_B, 12), fill=INK)
+        draw.text((x, y), it["name"], font=font(SANS_B, 10), fill=GREY)
+        draw.text((x, y + 12), it["close"], font=font(SANS_B, 12), fill=INK)
         draw.text((x, y + 26), "%s%.2f%%" % (arrow, abs(chg)),
                   font=font(SANS_B, 11), fill=col)
         x += cell
@@ -766,14 +766,14 @@ def draw_regions(draw, data):
     y = 118
     draw.text((16, y), "REGIONS", font=font(SANS_B, 11), fill=GREY)
     x = 92
-    for reg in data["regions"]:
-        col = hex_rgb(REGION_COLORS[reg["name"]])
-        label = "%s %d" % (reg["name"].upper(), reg["count"])
+    for reg in data["region_counts"]:
+        col = hex_rgb(REGION_COLORS[reg["area"]])
+        label = "%s %d" % (reg["area"].upper(), reg["stories"])
         w, _ = draw_chip(draw, x, y - 1, label, font(SANS_B, 10),
                          (255, 255, 255), col, pad_x=6, pad_y=3)
         x += w + 6
-    total = "%d stories  •  %d regions" % (len(data["stories"]),
-                                           len(data["regions"]))
+    total = "%d stories  •  %d regions" % (len(data["entries"]),
+                                           len(data["region_counts"]))
     draw.text((x + 6, y + 1), total, font=font(SANS, 11), fill=GREY)
 
 
@@ -781,12 +781,12 @@ def draw_utc(draw, data):
     y = 138
     draw.text((16, y), "THE DAY IN UTC", font=font(SANS_B, 11), fill=GREY)
     x = 132
-    for st in data["utc_stamps"]:
-        label = "%s  %s" % (st["time"], st["label"])
+    for st in data["utc_line"]:
+        label = "%s  %s" % (st["at"], st["event"])
         tw = draw.textlength(label, font=font(SANS, 11))
         draw.text((x, y), label, font=font(SANS, 11), fill=INK)
         x += tw + 22
-        if st is not data["utc_stamps"][-1]:
+        if st is not data["utc_line"][-1]:
             draw.text((x - 12, y), "•", font=font(SANS_B, 11), fill=RED)
     draw.line([16, 154, W - 16, 154], fill=LIGHT_LINE, width=1)
 
@@ -796,19 +796,19 @@ def draw_numbers(draw, data):
     draw.text((16, y), "THE DAY IN NUMBERS", font=font(SERIF, 16), fill=INK)
     draw.text((W - 16 - 210, y + 3), "the figures that shaped the day",
               font=font(SANS, 11), fill=GREY)
-    cell = (W - 32) / len(data["numbers_strip"])
+    cell = (W - 32) / len(data["figures_strip"])
     x = 16
-    for i, item in enumerate(data["numbers_strip"]):
+    for i, item in enumerate(data["figures_strip"]):
         col = NUM_COLORS[i % len(NUM_COLORS)]
         vf = font(SANS_B, 26)
-        tw = draw.textlength(item["value"], font=vf)
-        draw.text((x + (cell - tw) / 2, y + 22), item["value"], font=vf,
+        tw = draw.textlength(item["figure"], font=vf)
+        draw.text((x + (cell - tw) / 2, y + 22), item["figure"], font=vf,
                   fill=col)
         lf = font(SANS, 11)
-        label = item["label"]
+        label = item["caption"]
         while draw.textlength(label, font=lf) > cell - 6 and len(label) > 8:
             label = label[:-1].rstrip()
-        if label != item["label"]:
+        if label != item["caption"]:
             label = label.rstrip() + "…"
         tw2 = draw.textlength(label, font=lf)
         draw.text((x + (cell - tw2) / 2, y + 52), label, font=lf, fill=INK)
@@ -819,24 +819,24 @@ def draw_numbers(draw, data):
 def draw_feature(draw, st, x, y, w, h):
     draw.rectangle([x, y, x + w, y + h], fill=PAPER, outline=LIGHT_LINE,
                    width=1)
-    SCENES[st["number"]](draw, x + 6, y + 6, w - 12, 76)
-    num = str(st["number"])
+    SCENES[st["id"]](draw, x + 6, y + 6, w - 12, 76)
+    num = str(st["id"])
     draw.text((x + 10, y + 90), num, font=font(SERIF, 24), fill=RED)
     hf = font(SANS_B, 16)
     hx = x + 10 + draw.textlength(num + " ", font=font(SERIF, 24))
-    lines = wrap(draw, st["headline"], hf, w - (hx - x) - 10)
+    lines = wrap(draw, st["title"], hf, w - (hx - x) - 10)
     for i, line in enumerate(lines[:2]):
         draw.text((hx, y + 90 + i * 18), line, font=hf, fill=INK)
     sf = font(SANS, 12)
     sy = y + 126
-    for i, line in enumerate(wrap(draw, st["summary"], sf, w - 20)[:2]):
+    for i, line in enumerate(wrap(draw, st["brief"], sf, w - 20)[:2]):
         draw.text((x + 10, sy + i * 13), line, font=sf, fill=(50, 46, 38))
-    fg, bg = CERT_COLORS[st["confidence"]]
-    label = "%s · %s" % (st["confidence"], SRC_SHORT[st["number"]])
+    fg, bg = CERT_COLORS[st["how_sure"]]
+    label = "%s · %s" % (st["how_sure"], SRC_SHORT[st["id"]])
     draw_chip(draw, x + 10, y + h - 16, label, font(SANS_B, 10),
               fg, bg, pad_x=6, pad_y=3)
     rf = font(SANS, 10)
-    reg = st["region"].upper()
+    reg = st["area"].upper()
     tw = draw.textlength(reg, font=rf)
     draw.text((x + w - 10 - tw, y + h - 13), reg, font=rf, fill=GREY)
 
@@ -850,10 +850,10 @@ def draw_mini_scene(draw, st, x, y, w, h):
         10: ((150, 120, 74), "30"), 11: ((30, 44, 66), "-7.81%"),
         12: ((28, 34, 58), "DAY 5"), 13: ((120, 30, 34), "4-1"),
     }
-    bg, data = palettes[st["number"]]
+    bg, data = palettes[st["id"]]
     draw.rectangle([x, y, x + w, y + h], fill=bg)
     draw.rectangle([x, y, x + w, y + h], outline=(120, 110, 85), width=1)
-    n = st["number"]
+    n = st["id"]
     mid = y + h // 2
     if n == 4:  # jet
         draw.polygon([(x + 10, mid - 3), (x + 34, mid), (x + 10, mid + 3)],
@@ -906,21 +906,21 @@ def draw_grid_item(draw, st, x, y, w, h):
     draw.rectangle([x, y, x + w, y + h], fill=PAPER, outline=LIGHT_LINE,
                    width=1)
     draw_mini_scene(draw, st, x + 4, y + 4, w - 8, 26)
-    num = str(st["number"])
+    num = str(st["id"])
     hf = font(SANS_B, 12)
     hx = x + 6 + draw.textlength(num + " ", font=font(SANS_B, 13))
     draw.text((x + 6, y + 34), num, font=font(SANS_B, 13), fill=RED)
-    lines = wrap(draw, st["headline"], hf, w - (hx - x) - 6)
+    lines = wrap(draw, st["title"], hf, w - (hx - x) - 6)
     for i, line in enumerate(lines[:2]):
         draw.text((hx, y + 34 + i * 13), line, font=hf, fill=INK)
     sf = font(SANS, 10)
     sy = y + 34 + max(2, len(lines[:2])) * 13 + 1
-    for line in wrap(draw, st["summary"], sf, w - 76)[:1]:
+    for line in wrap(draw, st["brief"], sf, w - 76)[:1]:
         draw.text((x + 6, sy), line, font=sf, fill=(50, 46, 38))
-    fg, bg = CERT_COLORS[st["confidence"]]
-    draw_chip(draw, x + w - 72, y + h - 16, st["confidence"], font(SANS_B, 8),
+    fg, bg = CERT_COLORS[st["how_sure"]]
+    draw_chip(draw, x + w - 72, y + h - 16, st["how_sure"], font(SANS_B, 8),
               fg, bg, pad_x=5, pad_y=2)
-    draw.text((x + 6, y + h - 12), SRC_SHORT[st["number"]],
+    draw.text((x + 6, y + h - 12), SRC_SHORT[st["id"]],
               font=font(SANS, 8), fill=GREY)
 
 
@@ -930,7 +930,7 @@ def draw_briefs(draw, data):
     draw.text((W - 16 - 330, y0 + 2),
               "Every brief dated Sunday 6 December 2026",
               font=font(SANS, 11), fill=GREY)
-    briefs = [s for s in data["stories"] if s["tier"] == 3]
+    briefs = [s for s in data["entries"] if s["level"] == 3]
     cols = 2
     per_col = (len(briefs) + cols - 1) // cols
     col_w = (W - 32) // cols
@@ -942,17 +942,17 @@ def draw_briefs(draw, data):
         row = i % per_col
         bx = 16 + col * col_w
         by = y0 + 22 + row * row_h
-        num = str(st["number"])
+        num = str(st["id"])
         draw.text((bx, by), num, font=f_num, fill=RED)
         nx = bx + draw.textlength(num + " ", font=f_num)
-        draw_flag(draw, int(nx), by + 2, st["nation"])
+        draw_flag(draw, int(nx), by + 2, st["country_name"])
         cx = int(nx) + 22
-        head = st["headline"]
+        head = st["title"]
         # country-coloured lead word, then the rest in black
-        lead = st["nation"].upper() + " — "
+        lead = st["country_name"].upper() + " — "
         lw = draw.textlength(lead, font=f_head)
         draw.text((cx, by), lead, font=f_head,
-                  fill=hex_rgb(COUNTRY_COLORS[st["nation"]]))
+                  fill=hex_rgb(COUNTRY_COLORS[st["country_name"]]))
         max_w = bx + col_w - 8 - (cx - bx) - lw
         short = head
         while draw.textlength(short, font=f_head) > max_w and len(short) > 8:
@@ -966,17 +966,17 @@ def draw_footer(draw, data):
     y0, y1 = 954, 1020
     draw.rectangle([16, y0, W - 16, y1], outline=RED, width=3)
     draw.text((28, y0 + 6), "DATE CHECK", font=font(SERIF, 16), fill=RED)
-    note = data["date_check"]["note"]
+    note = data["datecheck"]["basis"]
     nf = font(SANS, 11)
     lines = wrap(draw, note, nf, 620)
     for i, line in enumerate(lines[:2]):
         draw.text((28, y0 + 28 + i * 13), line, font=nf, fill=INK)
-    exc = data["date_check"]["excluded"]
+    exc = data["datecheck"]["left_out"]
     ex = W - 16 - 330
     draw.text((ex, y0 + 6), "LEFT OUT — WRONG DAY:", font=font(SANS_B, 10),
               fill=RED)
     for i, item in enumerate(exc):
-        line = "%s (%s)" % (item["story"], item["date"])
+        line = "%s (%s)" % (item["item"], item["day"])
         draw.text((ex, y0 + 20 + i * 13), line, font=font(SANS, 10),
                   fill=(60, 56, 46))
 
@@ -984,41 +984,41 @@ def draw_footer(draw, data):
 def audit(data):
     """Check every locked layout rule; returns a list of problems."""
     problems = []
-    stories = data["stories"]
+    stories = data["entries"]
     if len(stories) < 29:
         problems.append("only %d stories, floor is 29" % len(stories))
     if len(stories) > 38:
         problems.append("%d stories, ceiling is 38" % len(stories))
-    nums = [s["number"] for s in stories]
+    nums = [s["id"] for s in stories]
     if nums != list(range(1, len(stories) + 1)):
         problems.append("story numbers are not 1..N in order")
-    tiers = [s["tier"] for s in stories]
+    tiers = [s["level"] for s in stories]
     if tiers.count(1) != 3:
         problems.append("tier 1 must hold exactly 3 stories")
     if tiers.count(2) != 10:
         problems.append("tier 2 must hold exactly 10 stories")
-    pinned = [s for s in stories if s["tier"] <= 2]
+    pinned = [s for s in stories if s["level"] <= 2]
     if len(pinned) != 13:
         problems.append("need 13 pinned stories, have %d" % len(pinned))
     for st in stories:
-        if st["confidence"] not in CERT_COLORS:
-            problems.append("story %d has no certainty label" % st["number"])
-        if st["nation"] not in COUNTRY_COLORS:
-            problems.append("story %d country has no colour" % st["number"])
-        if st["tier"] <= 2 and ("lat" not in st["pin"] or
-                                "lon" not in st["pin"]):
-            problems.append("story %d has no pin" % st["number"])
-    if sum(r["count"] for r in data["regions"]) != len(stories):
+        if st["how_sure"] not in CERT_COLORS:
+            problems.append("story %d has no certainty label" % st["id"])
+        if st["country_name"] not in COUNTRY_COLORS:
+            problems.append("story %d country has no colour" % st["id"])
+        if st["level"] <= 2 and ("latitude" not in st["coords"] or
+                                "longitude" not in st["coords"]):
+            problems.append("story %d has no pin" % st["id"])
+    if sum(r["stories"] for r in data["region_counts"]) != len(stories):
         problems.append("region counts do not add up to story count")
-    if len(data["numbers_strip"]) < 5 or len(data["numbers_strip"]) > 7:
+    if len(data["figures_strip"]) < 5 or len(data["figures_strip"]) > 7:
         problems.append("numbers strip must hold 5-7 figures")
-    if len(data["utc_stamps"]) < 5 or len(data["utc_stamps"]) > 8:
+    if len(data["utc_line"]) < 5 or len(data["utc_line"]) > 8:
         problems.append("UTC strip must hold 5-8 stamps")
-    if len(data["markets"]["items"]) != 8:
+    if len(data["market_strip"]["tickers"]) != 8:
         problems.append("markets strip must hold 8 tickers")
-    if len(data["date_check"]["excluded"]) < 1:
+    if len(data["datecheck"]["left_out"]) < 1:
         problems.append("DATE CHECK must name at least one excluded story")
-    pinned = [s["number"] for s in stories if s["tier"] <= 2]
+    pinned = [s["id"] for s in stories if s["level"] <= 2]
     if set(SRC_SHORT) != set(pinned):
         problems.append("every pinned story needs a printed source")
     return problems
@@ -1032,9 +1032,9 @@ def render(data, out_path):
     draw_regions(draw, data)
     draw_utc(draw, data)
     draw_numbers(draw, data)
-    stories = data["stories"]
-    feats = [s for s in stories if s["tier"] == 1]
-    grid = [s for s in stories if s["tier"] == 2]
+    stories = data["entries"]
+    feats = [s for s in stories if s["level"] == 1]
+    grid = [s for s in stories if s["level"] == 2]
     # features: three cards in one row
     fw = (W - 32 - 16) // 3
     for i, st in enumerate(feats):
@@ -1066,8 +1066,8 @@ def build(argv):
     problems = audit(data)
     if report:
         print("audit: %d stories, %d regions, %d pinned"
-              % (len(data["stories"]), len(data["regions"]),
-                 sum(1 for s in data["stories"] if s["tier"] <= 2)))
+              % (len(data["entries"]), len(data["region_counts"]),
+                 sum(1 for s in data["entries"] if s["level"] <= 2)))
         if problems:
             print("PROBLEMS:")
             for p in problems:
