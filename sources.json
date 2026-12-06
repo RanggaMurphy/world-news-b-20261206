@@ -1092,7 +1092,7 @@
         "name": "Ethereum"
       }
     ],
-    "notes": [
+    "source_notes": [
       {"text": "The Edge US market wrap 4 Dec 2026 (AP-based closes)"},
       {"text": "The Edge Europe market wrap 4 Dec 2026"},
       {"text": "Finnhub BTC/ETH snapshot 2026-12-06 00:58:45 UTC"}
