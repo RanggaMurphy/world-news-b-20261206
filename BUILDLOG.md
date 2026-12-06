@@ -75,6 +75,18 @@
   whole, pins separated, footer clean, 300px still reads as
   the day's news picture. Determinism re-verified (Render C).
 
+## Beacon root rebuild (6 Dec 2026)
+
+- The first history bundled LICENSE into the root commit, so the
+  kit's repo_created_after_open check failed: a beacon root must
+  hold .makefun/freshness.json alone.
+- The branch was force-updated to corrected history: a root with
+  freshness.json alone (drand round 34571846), then LICENSE, then
+  the entry with the repaired files. The GitHub repo itself was
+  kept (created 01:02:19Z, after the 00:00 UTC opening; the
+  delete API is not available to this token), and its About was
+  already set from the start.
+
 ## Checks
 
 - `render.py --report`: audit OK — 33 stories, 7 regions,
