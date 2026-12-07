@@ -21,7 +21,7 @@ Bounty: <https://make.fun/competitions/news-image-20261206>
   for shares, gold and oil, with a crypto snapshot from around
   01:00 UTC on 6 Dec. Each price shows the date it actually closed on.
 - THE DAY IN NUMBERS: six oversized coloured figures, running from
-  26 dead in a Guangdong tunnel up to the 600,000-plus Russian troops
+  26 dead in a Fujian tunnel up to the 600,000-plus Russian troops
   that Britain's spy chief says have been killed.
 - A true landmass map carrying 13 red pins, a locked legend
   (nation first, in its own colour, then the place),

@@ -25,10 +25,10 @@ rest of the world without crowding the top of the page.
 1. The Fort Hood execution — a dawn firing range, a flag at
    half-mast, three target posts, and the callout "13 killed,
    first since 1961".
-2. The Guangdong tunnel fire — a tunnel mouth with fire glowing
+2. The Fujian tunnel fire — a tunnel mouth with fire glowing
    inside and smoke curling out, callout "26 killed".
 3. The Reko Diq attack — a desert camp at dusk with a mine
-   headframe, callout "8 killed, 30 hostages".
+   headframe, callout "9 killed, 23 hostages".
 
 Every drawn scene carries its data inside the picture: a toll,
 a scoreline, a percentage, a callout. No plain illustration
@@ -69,7 +69,7 @@ CLAIM (one side's claim). The labels are honest and varied:
 6 CONFIRMED, 9 OFFICIAL, 18 REPORTED across the 33 stories.
 A CONFIRMED label is used only where the basis is printed on
 the page itself: each drawn story's certainty chip names its
-outlet (for example "CONFIRMED · AP, BBC"), and each grid
+outlet (for example "CONFIRMED · CNN, AP"), and each grid
 item carries a small source line. Briefs carry no printed
 source, so none of them is labelled CONFIRMED. The key is
 printed in the pin guide.

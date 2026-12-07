@@ -2,8 +2,8 @@
 
 - Competition: news-image-20261206, "Sum up 6 December's
   world news in one image".
-- Status at build: open, no entry fee. Deadline Monday
-  7 December 2026 07:00 WIB (2026-12-08T00:00:00Z).
+- Status at build: open, no entry fee. Deadline Tuesday
+  8 December 2026 07:00 WIB (2026-12-08T00:00:00Z).
   Results due 2026-12-22T08:00:00Z.
 - Repo: RanggaMurphy/world-news-b-20261206, created after the
   edition opened (2026-12-06T01:02:19Z), public, MIT licence,
@@ -19,8 +19,8 @@
 
 A Sunday of hard news and football. The US military carried
 out its first execution in 65 years at Fort Hood. A tunnel
-fire in Guangdong killed 26. Gunmen stormed a desert mine in
-Pakistan, killing eight and taking about 30 hostages. A US
+fire in Fuding, Fujian killed 26. Gunmen stormed a desert mine in
+Pakistan, killing nine and taking 23 hostages. A US
 F-16 went down near Iran and its pilot was pulled from the
 sea by an unmanned boat. The Gambia voted with marbles for a
 president seeking a third term. Winter storms flooded 22,000

@@ -91,9 +91,9 @@ CERT_COLORS = {
 # Short source shown in the picture beside each drawn story's certainty
 # label, so the basis of CONFIRMED and OFFICIAL is visible on the page.
 SRC_SHORT = {
-    1: "Army", 2: "AP", 3: "AP · BBC", 4: "CENTCOM", 5: "AP · AJ",
-    6: "Gaza office", 7: "LiveScore", 8: "AP", 9: "Reuters",
-    10: "Local reports", 11: "Nvidia", 12: "Reuters", 13: "LiveScore",
+    1: "Army", 2: "Xinhua · AP", 3: "CNN · AP", 4: "CENTCOM", 5: "AP · 234Radio",
+    6: "Gaza office", 7: "LiveScore", 8: "AP", 9: "SPA",
+    10: "Reuters", 11: "Nvidia", 12: "Wire Post", 13: "TBS",
 }
 
 COUNTRY_COLORS = {
@@ -364,7 +364,7 @@ def scene_mine(draw, x, y, w, h):
                   y + int(h * 0.90)], fill=(30, 30, 30))
     draw.ellipse([x + int(w * 0.48), y + int(h * 0.85), x + int(w * 0.51),
                   y + int(h * 0.90)], fill=(30, 30, 30))
-    callout(draw, x + 8, y + 8, "8 KILLED  •  30 HOSTAGES", font(SANS_B, 13))
+    callout(draw, x + 8, y + 8, "9 KILLED  •  23 HOSTAGES", font(SANS_B, 13))
 
 
 def scene_jet_sea(draw, x, y, w, h):

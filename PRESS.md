@@ -8,16 +8,16 @@ For editors picking up this entry: the picture is a single
 
 The US military carried out its first execution in 65 years
 — a firing squad at Fort Hood, Texas, for the 2009 shooting
-of 13 people. A tunnel fire in Guangdong killed 26. Gunmen
-stormed a desert mine in Pakistan, killing eight and taking
-about 30 hostages. A US F-16 went down near Iran; its pilot
+of 13 people. A tunnel fire in Fuding, Fujian killed 26. Gunmen
+stormed a desert mine in Pakistan, killing nine and taking
+23 hostages. A US F-16 went down near Iran; its pilot
 was pulled from the sea by an unmanned boat.
 
 ## The numbers
 
-- 26 killed in the Guangdong tunnel fire
+- 26 killed in the Fujian tunnel fire
 - 600,000+ Russian troops killed, per Britain's MI6 chief
-- 8 killed in the Pakistan mine attack
+- 9 killed in the Pakistan mine attack
 - 1.14 million voters in The Gambia
 - 22,000 tents flooded in Gaza
 - 3-0: Chelsea beat Liverpool
@@ -31,8 +31,10 @@ $43,167 (-2.32%), Ethereum $1,334 (-4.60%).
 
 ## How it was made
 
-Every story is dated 6 December 2026 in some time zone, with
-a certainty label — CONFIRMED, OFFICIAL or REPORTED — and a
+Most stories broke on 4-5 December and were still being
+reported on 6 December; the DATE CHECK footer names the seven
+whose printed times were corrected. Every story carries a
+certainty label — CONFIRMED, OFFICIAL or REPORTED — and a
 source in `sources.json`. The map is drawn from a landmass
 dataset, not traced from a photograph. The image is rendered
 by `render.py` from `sources.json` and is byte-identical on

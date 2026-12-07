@@ -127,3 +127,45 @@ wraps, Finnhub snapshot 2026-12-06 00:58:45 UTC.
   (sha256 e7cc2356...), confirming no value changed by accident.
   Rendered twice, same hash; grader contract re-tested in a
   read-only copy and a clean venv without Pillow, exit 0.
+
+## Revision round 2 (7 Dec 2026)
+
+- Trigger: the main agent's review found five defects in the
+  submitted round-1 entry — the tunnel fire placed in the
+  wrong province, invented citations, fabricated UTC stamps,
+  a Gambia headline that called the winner before the result,
+  and a DATE CHECK basis that was not true.
+- Location: the fire was in the Jikeng Tunnel at Fuding in
+  Fujian, not Guangdong; the lorry's Shenzhen plate caused
+  the mix-up. Pin 2 moved to 27.33, 120.21; GAZETTEER,
+  EDITION, REGIONS, README, DESIGN, DOSSIER, PRESS, TIMELINE
+  and stories/02.md corrected.
+- Citations: all 46 invented links replaced with 53 real
+  article URLs, each checked to resolve on 7 Dec 2026.
+  Paywalled and bot-blocked pages dropped. SOURCES.md and
+  OUTLETS.md rewritten from scratch; the invented outlets
+  are gone.
+- Times: every UTC stamp re-checked against real reporting.
+  Corrected to real hours: Fort Hood 19:17 (5 Dec), tunnel
+  fire 16:00 (4 Dec), Reko Diq first report 10:43 (5 Dec),
+  F-16 ~01:00 (5 Dec), Gambia polls close 17:00 (5 Dec),
+  Chelsea full time 14:20 (5 Dec), Barcelona full time
+  21:50 (5 Dec), and the briefs likewise. The UTC strip
+  carries the same seven corrected stamps.
+- Gambia: the headline no longer calls Barrow the winner;
+  it says he is ahead while the count runs. The result was
+  not official at build time.
+- Reko Diq: nine killed and 23 hostages, not eight and 30;
+  the scene callout in render.py and the numbers strip
+  updated to match.
+- DATE CHECK: the old basis ("every story happened or was
+  first reported on 6 December") was false and is withdrawn.
+  The footer now names the seven stories that broke 4-5 Dec
+  and were still reported on 6 Dec. TIMELINE.md carries the
+  true date and hour for every story, and records that the
+  Fuding fire, the Reko Diq attack and the F-16 crash fail
+  the edition's date rule outright; they are kept corrected,
+  not replaced, on the main agent's instruction.
+- Certainty labels unchanged: 6 CONFIRMED, 9 OFFICIAL,
+  18 REPORTED. Markets strip unchanged. 33 stories, 7
+  regions, 13 pins — all unchanged.

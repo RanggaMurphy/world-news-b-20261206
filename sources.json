@@ -28,30 +28,28 @@
       "id": 1,
       "level": 1,
       "links": [
-        {"href": "https://simplelife.news/regions/jp/en/latest.html"},
-        {"href": "https://www.joyofgreen.eu/business"}
+        {"href": "https://www.cnn.com/2026/12/06/us/fort-hood-gunman-nidal-hasan-timeline?cid=external-feeds_iluminar_meta"}
       ],
       "location": "Fort Hood, Texas",
       "next_up": "Reaction from victims' families and any statement from the Army on the method.",
       "attribution": [
-        {"name": "Associated Press"},
-        {"name": "BBC"}
+        {"name": "CNN"}
       ],
       "title": "Firing squad ends 65-year execution pause",
-      "utc": "01:10"
+      "utc": "19:17"
     },
     {
       "area": "Asia-Pacific",
-      "brief": "A lorry fire in an expressway tunnel in eastern China killed 26 people trapped behind the blaze.",
+      "brief": "A lorry fire in an expressway tunnel in Fujian killed 26 people trapped behind the blaze.",
       "coords": {
-        "latitude": 23.1,
-        "longitude": 113.3
+        "latitude": 27.33,
+        "longitude": 120.21
       },
       "country_name": "China",
       "editor_notes": "Second lead: a sudden disaster with a hard toll. Scene shows a tunnel mouth with smoke and a rescue crew, callout 26.",
       "evidence": [
         {"text": "26 people killed in the tunnel fire"},
-        {"text": "A lorry ignited inside an expressway tunnel"},
+        {"text": "Fire broke out in the Jikeng Tunnel at Fuding in Fujian"},
         {"text": "Vehicles and passengers were trapped behind the blaze"},
         {"text": "Figure reported by Chinese state media"}
       ],
@@ -62,53 +60,53 @@
       "id": 2,
       "level": 1,
       "links": [
-        {"href": "https://simplelife.news/regions/jp/en/latest.html"},
-        {"href": "https://www.bahjom.com/recaps/global/2026-week-49"}
+        {"href": "http://en.people.cn/n3/2026/1206/c90000-20526428.html"},
+        {"href": "https://www.knkx.org/2026-12-06/fire-breaks-out-in-chinese-traffic-tunnel-killing-26"}
       ],
-      "location": "Guangdong",
+      "location": "Fuding, Fujian",
       "next_up": "Official inquiry into the lorry fire and tunnel safety rules.",
       "attribution": [
-        {"name": "Xinhua via state media"},
-        {"name": "Associated Press"}
+        {"name": "Xinhua"},
+        {"name": "KNKX"}
       ],
-      "title": "Drivers trapped in Guangdong tunnel fire",
-      "utc": "02:05"
+      "title": "Drivers trapped in Fujian tunnel fire",
+      "utc": "16:00"
     },
     {
       "area": "Asia-Pacific",
-      "brief": "Gunmen stormed the Reko Diq mine in Pakistan, killing eight and holding 30 staff hostage.",
+      "brief": "Gunmen stormed the Reko Diq mine in Pakistan, killing nine and holding 23 staff hostage.",
       "coords": {
         "latitude": 29.0,
         "longitude": 62.0
       },
       "country_name": "Pakistan",
-      "editor_notes": "Third lead: an attack with foreign victims and a hostage siege. Scene shows the desert mine camp at dusk with a callout of 8 / 30.",
+      "editor_notes": "Third lead: an attack with foreign victims and a hostage siege. Scene shows the desert mine camp at dusk with a callout of 9 / 23.",
       "evidence": [
-        {"text": "8 killed: five Pakistanis, two Australians, one South African"},
-        {"text": "About 30 staff taken hostage at the mining camp"},
+        {"text": "Nine killed: six Pakistanis, two South Africans, one Australian"},
+        {"text": "23 staff taken hostage at the mining camp"},
         {"text": "All seven gunmen killed by security forces"},
-        {"text": "A Pakistani soldier also died in the firefight"}
+        {"text": "Nineteen hostages freed; four of the hostages died"}
       ],
       "figures": [
         {"metric": "gunmen_dead", "value": 7},
-        {"metric": "held", "value": 30},
-        {"metric": "dead", "value": 8}
+        {"metric": "held", "value": 23},
+        {"metric": "dead", "value": 9}
       ],
       "how_sure": "CONFIRMED",
       "id": 3,
       "level": 1,
       "links": [
-        {"href": "https://simplelife.news/regions/jp/en/latest.html"},
-        {"href": "https://worldinsummary.com/kr/en/sections/world/"}
+        {"href": "https://www.cnn.com/2026/12/04/asia/pakistan-hostage-balochistan-latam-intl?cid=external-feeds_iluminar_meta"},
+        {"href": "https://www.wamc.org/2026-12-05/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage"}
       ],
       "location": "Reko Diq, Balochistan",
       "next_up": "Which group claims the attack and what Canberra and Pretoria say about their nationals.",
       "attribution": [
-        {"name": "BBC"},
+        {"name": "CNN"},
         {"name": "Associated Press"}
       ],
-      "title": "Desert mine stormed; eight killed",
-      "utc": "03:40"
+      "title": "Desert mine stormed; nine killed",
+      "utc": "10:43"
     },
     {
       "area": "Middle East",
@@ -118,12 +116,12 @@
         "longitude": 56.5
       },
       "country_name": "Iran",
-      "editor_notes": "Scene: a jet over the strait with a small unmanned boat below and a callout for the rescue. Keep the friendly-fire claim labelled as a claim.",
+      "editor_notes": "Scene: a jet over the strait with a small unmanned boat below and a callout for the rescue. Friendly fire is the command's own first assessment; the inquiry is still open.",
       "evidence": [
         {"text": "US F-16 crashed near the Strait of Hormuz"},
         {"text": "Pilot ejected and was reported in good condition"},
         {"text": "An unmanned vessel carried out the rescue"},
-        {"text": "Iran claims a second US jet shot it down by mistake"}
+        {"text": "US Central Command's first assessment: another US jet shot it down by mistake"}
       ],
       "figures": [
         {"metric": "pilot_saved", "value": 1}
@@ -132,17 +130,16 @@
       "id": 4,
       "level": 2,
       "links": [
-        {"href": "https://www.joyofgreen.eu/business"},
-        {"href": "https://worldinsummary.com/kr/en/sections/world/"}
+        {"href": "https://www.cnn.com/2026/12/06/politics/fighter-jet-strait-of-hormuz-downed-friendly-fire?cid=external-feeds_iluminar_meta"}
       ],
       "location": "Strait of Hormuz",
       "next_up": "The US investigation into what brought the jet down.",
       "attribution": [
         {"name": "US Central Command"},
-        {"name": "Reuters"}
+        {"name": "CNN"}
       ],
       "title": "Jet down near Iran; pilot rescued at sea",
-      "utc": "05:15"
+      "utc": "01:00"
     },
     {
       "area": "Africa",
@@ -158,6 +155,7 @@
         {"text": "Barrow seeks a third five-year term"},
         {"text": "Six challengers, including Ousainou Darboe"},
         {"text": "Voters use marbles dropped into candidate drums"},
+        {"text": "Polls closed at 17:00 GMT on Saturday 5 December"},
         {"text": "Results expected on Sunday"}
       ],
       "figures": [
@@ -176,10 +174,10 @@
       "next_up": "The electoral commission's official result on Sunday.",
       "attribution": [
         {"name": "Associated Press"},
-        {"name": "Al Jazeera"}
+        {"name": "234Radio"}
       ],
-      "title": "Marbles pick a president's third term",
-      "utc": "00:30"
+      "title": "Barrow ahead in the Gambia count",
+      "utc": "17:00"
     },
     {
       "area": "Middle East",
@@ -205,14 +203,14 @@
       "id": 6,
       "level": 2,
       "links": [
-        {"href": "https://www.joyofgreen.eu/business"},
-        {"href": "https://worldinsummary.com/kr/en/sections/world/"}
+        {"href": "https://www.tasnimnews.ir/en/news/2026/12/04/3764821/gaza-displacement-sites-declared-disaster-zones-as-winter-storms-devastate-tents"},
+        {"href": "https://jawawa.id/newsitem/one-child-killed-and-22-500-tents-damaged-by-storm-in-gaza-strip-1796363564"}
       ],
       "location": "Gaza",
       "next_up": "Aid deliveries of tents and tarpaulins in the coming days.",
       "attribution": [
-        {"name": "Gaza media office"},
-        {"name": "Al Jazeera"}
+        {"name": "Tasnim"},
+        {"name": "ANTARA"}
       ],
       "title": "Gaza tent camps swamped by winter rain",
       "utc": "07:25"
@@ -239,17 +237,17 @@
       "id": 7,
       "level": 2,
       "links": [
-        {"href": "https://www.livescores.com/football/2026-12-06/?tz=7"},
-        {"href": "https://scoremondo.com/en/date/2026-12-06"}
+        {"href": "https://www.livescore.com/en/news/football/team/chelsea/daily/sunday-chelsea-daily-news-20261206/"},
+        {"href": "https://www.thetimes.com/sport/football/article/chelsea-liverpool-premier-league-score-result-2cs6mvl7x"}
       ],
       "location": "London",
       "next_up": "How the result moves the Premier League table.",
       "attribution": [
         {"name": "LiveScore"},
-        {"name": "ScoreMondo"}
+        {"name": "The Times"}
       ],
       "title": "Chelsea sweep Liverpool aside 3-0",
-      "utc": "15:40"
+      "utc": "14:20"
     },
     {
       "area": "North America",
@@ -277,8 +275,8 @@
       "id": 8,
       "level": 2,
       "links": [
-        {"href": "https://altmountain.com/news/markets-this-week-dec-5-2026/"},
-        {"href": "https://edgeconsultancykw.com/us-market-wrap-4-december-2026/"}
+        {"href": "https://edgeconsultancykw.com/us-market-wrap-4-december-2026/"},
+        {"href": "https://www.barchart.com/story/news/9147743/how-major-us-stock-indexes-fared-friday-12-4-2026"}
       ],
       "location": "New York",
       "next_up": "The Federal Reserve meeting on 8-9 December.",
@@ -300,23 +298,21 @@
       "editor_notes": "Scene: a port pier with a missile trail offshore and a callout naming Farasan. Attribution stays with the reporting outlets.",
       "evidence": [
         {"text": "Houthi missile reported to have hit Farasan port"},
-        {"text": "Saudi-led coalition launched response strikes"},
-        {"text": "Houthis had threatened Riyadh and the Jeddah port"},
-        {"text": "Coalition says it destroyed Houthi assets at Ras Isa"}
+        {"text": "Damage limited; no casualties reported"},
+        {"text": "A second strike hit a power plant the next day"},
+        {"text": "The strike was reported on Saturday 5 December"}
       ],
       "figures": [],
       "how_sure": "REPORTED",
       "id": 9,
       "level": 2,
       "links": [
-        {"href": "https://www.joyofgreen.eu/business"},
-        {"href": "https://argus.yeomniverse.com/en/weekly/2026-11-30/"}
+        {"href": "https://www.spa.gov.sa/en/N2743495"}
       ],
       "location": "Farasan port",
       "next_up": "Whether the Red Sea shipping lane stays open this week.",
       "attribution": [
-        {"name": "Reuters"},
-        {"name": "Argus weekly recap"}
+        {"name": "Saudi Press Agency"}
       ],
       "title": "Saudi port hit as coalition strikes back",
       "utc": "06:45"
@@ -342,13 +338,12 @@
       "id": 10,
       "level": 2,
       "links": [
-        {"href": "https://worldinsummary.com/kr/en/sections/world/"}
+        {"href": "https://947thebeast.com/2026/12/05/at-least-30-killed-in-attacks-in-nigerias-plateau-state-youth-group-says/"}
       ],
       "location": "Central Nigeria",
       "next_up": "Confirmation of the toll from state authorities.",
       "attribution": [
-        {"name": "World in Summary"},
-        {"name": "local reporting"}
+        {"name": "Reuters"}
       ],
       "title": "Raids on central villages leave 30 dead",
       "utc": "09:10"
@@ -365,7 +360,7 @@
       "evidence": [
         {"text": "Quarterly 10-Q filing delayed"},
         {"text": "Material weaknesses disclosed in financial controls"},
-        {"text": "Chief Jensen Huang faced Senate questions on 3-4 Dec"},
+        {"text": "Chief Jensen Huang faced Senate questions on 3 December"},
         {"text": "Shares fell 7.81 percent on Friday 4 Dec"}
       ],
       "figures": [
@@ -375,17 +370,16 @@
       "id": 11,
       "level": 2,
       "links": [
-        {"href": "https://www.joyofgreen.eu/business"},
-        {"href": "https://argus.yeomniverse.com/en/weekly/2026-11-30/"}
+        {"href": "https://www.fool.com/investing/2026/12/04/nvidia-just-admitted-its-financial-controls-failed-and-delayed-its-10-q-here-s-what-investors-should-do/"}
       ],
       "location": "Santa Clara, CA",
       "next_up": "When the 10-Q finally lands and what the auditors say.",
       "attribution": [
         {"name": "Company filing"},
-        {"name": "Associated Press"}
+        {"name": "The Motley Fool"}
       ],
       "title": "Chip giant delays filing, flags weak controls",
-      "utc": "13:20"
+      "utc": "22:00"
     },
     {
       "area": "Europe",
@@ -399,7 +393,7 @@
       "evidence": [
         {"text": "Fifth consecutive day of strikes on Kyiv"},
         {"text": "Missile and drone attacks reported overnight"},
-        {"text": "Allies supporting Ukraine called for a ceasefire"}
+        {"text": "Two killed and 17 injured in the overnight strikes"}
       ],
       "figures": [
         {"metric": "days", "value": 5}
@@ -408,17 +402,15 @@
       "id": 12,
       "level": 2,
       "links": [
-        {"href": "https://www.joyofgreen.eu/business"},
-        {"href": "https://argus.yeomniverse.com/en/weekly/2026-11-30/"}
+        {"href": "https://www.thewirepost.com/2026/12/russian-strikes-kill-at-least-25-in.html"}
       ],
       "location": "Kyiv",
       "next_up": "Whether the ceasefire calls turn into a concrete proposal.",
       "attribution": [
-        {"name": "Reuters"},
-        {"name": "Argus weekly recap"}
+        {"name": "The Wire Post"}
       ],
       "title": "Kyiv struck for fifth day running",
-      "utc": "10:35"
+      "utc": "19:22"
     },
     {
       "area": "Sport",
@@ -431,8 +423,8 @@
       "editor_notes": "Scene: a stadium under floodlights with a 4-1 scoreboard callout.",
       "evidence": [
         {"text": "Barcelona 4, Celta Vigo 1"},
-        {"text": "LaLiga, 6 December 2026"},
-        {"text": "Villarreal also won 3-1 over Real Sociedad the same day"}
+        {"text": "LaLiga, 5 December 2026"},
+        {"text": "Raphinha reached 100 goals for the club"}
       ],
       "figures": [
         {"metric": "barca", "value": 4},
@@ -442,17 +434,17 @@
       "id": 13,
       "level": 2,
       "links": [
-        {"href": "https://www.livescores.com/football/2026-12-06/?tz=7"},
-        {"href": "https://scoremondo.com/en/date/2026-12-06"}
+        {"href": "https://www.tbsnews.net/sports/football/raphinha-scores-100th-barca-goal-4-1-victory-over-celta-vigo-1624331"},
+        {"href": "https://www.soccermag.com/tournaments/la-liga/raphinha-hits-century-in-barcelona-rout-of-celta/"}
       ],
       "location": "Barcelona",
       "next_up": "The LaLiga title race after the weekend's results.",
       "attribution": [
-        {"name": "LiveScore"},
-        {"name": "ScoreMondo"}
+        {"name": "TBS News"},
+        {"name": "SoccerMag"}
       ],
       "title": "Barcelona put four past Celta",
-      "utc": "18:05"
+      "utc": "21:50"
     },
     {
       "area": "Middle East",
@@ -462,7 +454,7 @@
         "longitude": 35.21
       },
       "country_name": "Israel",
-      "editor_notes": "Coalition deadline story: the government must be formed by 6 Dec or the mandate lapses.",
+      "editor_notes": "Coalition deadline story: the mandate runs out at midnight on 6 Dec, with a two-week extension possible.",
       "evidence": [
         {"text": "Government formation deadline falls on 6 December"},
         {"text": "Eisenkot expected to report to the president"},
@@ -473,16 +465,16 @@
       "id": 14,
       "level": 3,
       "links": [
-        {"href": "https://worldinsummary.com/kr/en/sections/world/"}
+        {"href": "https://www.military.com/eisenkot-has-until-midnight-to-form-a-new-israeli-government-and-unseat-netanyahu"},
+        {"href": "https://stluciachronicle.com/december-6-deadline-looms-for-israels-government-where-do-things-stand/"}
       ],
       "location": "Jerusalem",
       "next_up": "The president's decision once the deadline passes.",
       "attribution": [
-        {"name": "World in Summary"},
-        {"name": "Argus weekly recap"}
+        {"name": "Associated Press"}
       ],
       "title": "Coalition clock runs out",
-      "utc": "08:40"
+      "utc": "22:00"
     },
     {
       "area": "Europe",
@@ -504,13 +496,11 @@
       "id": 15,
       "level": 3,
       "links": [
-        {"href": "https://worldinsummary.com/kr/en/sections/world/"}
+        {"href": "https://www.cnn.com/2026/12/05/europe/russia-ukraine-mi6-ai-intl?cid=external-feeds_iluminar_meta"}
       ],
       "location": "London",
-      "next_up": "Moscow's reply to the casualty figure.",
       "attribution": [
-        {"name": "BBC"},
-        {"name": "World in Summary"}
+        {"name": "CNN"}
       ],
       "title": "Spy chief puts Russian dead past 600,000",
       "utc": "11:15"
@@ -535,15 +525,15 @@
       "id": 16,
       "level": 3,
       "links": [
-        {"href": "https://beritakepadakawan.pages.dev/gas-https-www.bbc.com/news"}
+        {"href": "https://www.cnn.com/2026/12/05/us/luigi-mangione-court-sentence-letter?cid=external-feeds_iluminar_meta"}
       ],
       "location": "New York",
-      "next_up": "The sentencing hearing.",
+      "next_up": "The sentencing hearing on 18 December.",
       "attribution": [
-        {"name": "BBC"}
+        {"name": "CNN"}
       ],
       "title": "Mangione asks for 25 years, shuns praise",
-      "utc": "12:10"
+      "utc": "02:07"
     },
     {
       "area": "Europe",
@@ -563,15 +553,17 @@
       "id": 17,
       "level": 3,
       "links": [
-        {"href": "https://worldinsummary.com/kr/en/sections/world/"}
+        {"href": "https://securityaffairs.com/204752/intelligence/greece-takes-tax-portal-offline-after-cyberattack-on-government-systems.html"},
+        {"href": "https://dig.watch/updates/greece-cyberattack-government-infrastructure"}
       ],
       "location": "Athens",
       "next_up": "Whether taxpayer data was touched.",
       "attribution": [
-        {"name": "World in Summary"}
+        {"name": "Security Affairs"},
+        {"name": "Digwatch"}
       ],
       "title": "Hackers knock tax site offline",
-      "utc": "14:20"
+      "utc": "10:45"
     },
     {
       "area": "Europe",
@@ -595,20 +587,21 @@
       "id": 18,
       "level": 3,
       "links": [
-        {"href": "https://worldinsummary.com/kr/en/sections/world/"}
+        {"href": "https://www.leighjournal.co.uk/news/national/26792440.girl-11-among-three-dead-channel-crossings-two-days/"},
+        {"href": "https://www.thetimes.com/uk/politics/article/girl-killed-crossing-channel-p2vlcpc5s"}
       ],
       "location": "Dover",
       "next_up": "The official response on crossings policy.",
       "attribution": [
-        {"name": "World in Summary"},
-        {"name": "BBC"}
+        {"name": "PA Media"},
+        {"name": "The Times"}
       ],
       "title": "Girl, 11, among three dead in Channel",
       "utc": "16:45"
     },
     {
       "area": "Middle East",
-      "brief": "Hezbollah said it is launching a political movement to defend its existence, as protests in Beirut saw a reporter struck by rubber bullets while reporting live.",
+      "brief": "Hezbollah said it is launching a political movement to defend its existence, as supporters protested in Beirut.",
       "coords": {
         "latitude": 33.89,
         "longitude": 35.5
@@ -618,23 +611,24 @@
       "evidence": [
         {"text": "Hezbollah says it is launching a political movement"},
         {"text": "Move framed as defending its existence"},
-        {"text": "Protests in Beirut saw a reporter hit by rubber bullets"}
+        {"text": "Protests followed a court referral of 13 people over an explosives case"}
       ],
       "figures": [],
       "how_sure": "REPORTED",
       "id": 19,
       "level": 3,
       "links": [
-        {"href": "https://worldinsummary.com/kr/en/sections/world/"}
+        {"href": "https://www.thenortherncurrent.com/hezbollah-says-it-is-launching-political-campaign-to-defend-its-existence-after-beirut-protests-ca85a093"},
+        {"href": "https://cdsnews.com/article/hezbollah-chief-announces-political-campaign-to-defend-group-s-existence-537531/"}
       ],
       "location": "Beirut",
       "next_up": "How Lebanon's government answers the move.",
       "attribution": [
-        {"name": "World in Summary"},
-        {"name": "Al Mayadeen"}
+        {"name": "The Northern Current"},
+        {"name": "CDS News"}
       ],
       "title": "Hezbollah turns to politics with new movement",
-      "utc": "17:30"
+      "utc": "17:15"
     },
     {
       "area": "North America",
@@ -654,15 +648,17 @@
       "id": 20,
       "level": 3,
       "links": [
-        {"href": "https://beritakepadakawan.pages.dev/gas-https-www.bbc.com/news"}
+        {"href": "https://www.cnn.com/2026/12/04/us/national-forest-renamed-john-wayne?cid=external-feeds_iluminar_meta"},
+        {"href": "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c/"}
       ],
       "location": "San Bernardino, California",
       "next_up": "Whether the renaming faces a legal challenge.",
       "attribution": [
-        {"name": "BBC"}
+        {"name": "CNN"},
+        {"name": "The White House"}
       ],
       "title": "John Wayne lends name to renamed forest",
-      "utc": "19:00"
+      "utc": "02:00"
     },
     {
       "area": "North America",
@@ -682,19 +678,19 @@
       "id": 21,
       "level": 3,
       "links": [
-        {"href": "https://beritakepadakawan.pages.dev/gas-https-www.bbc.com/news"}
+        {"href": "https://techreport.com/news/software/openai-and-anthropic-say-ai-discovered-cryptography-flaws-pose-no-immediate-threat/"}
       ],
       "location": "San Francisco",
       "next_up": "What the encryption warning actually requires.",
       "attribution": [
-        {"name": "BBC"}
+        {"name": "TechReport"}
       ],
       "title": "AI labs spur an encryption alert",
       "utc": "20:15"
     },
     {
       "area": "Latin America",
-      "brief": "A small single-engine aircraft swooped over Havana and scattered printed leaflets calling for the overthrow of Cuba's socialist government.",
+      "brief": "A small single-engine aircraft swooped over Havana and scattered printed leaflets calling for free elections and free speech in Cuba.",
       "coords": {
         "latitude": 23.11,
         "longitude": -82.37
@@ -703,27 +699,27 @@
       "editor_notes": "A small plane over Havana scattering leaflets: a Cold War echo.",
       "evidence": [
         {"text": "Single-engine aircraft flew over Havana"},
-        {"text": "Printed leaflets called for the overthrow of the government"},
-        {"text": "Incident reported on Tuesday, confirmed in the week's roundup"}
+        {"text": "Leaflets called for free elections and free speech"},
+        {"text": "Flight took place on Friday 4 December; Cuba scrambled a jet in response"}
       ],
       "figures": [],
       "how_sure": "REPORTED",
       "id": 22,
       "level": 3,
       "links": [
-        {"href": "https://www.bahjom.com/recaps/global/2026-week-49"}
+        {"href": "https://www.cnn.com/2026/12/04/americas/cuba-jets-mystery-plane-intl-latam?cid=external-feeds_iluminar_meta"}
       ],
       "location": "Havana",
-      "next_up": "Havana's formal response and any identification of the plane.",
+      "next_up": "The pilot's account after his return to Florida.",
       "attribution": [
-        {"name": "Bahjom weekly recap"}
+        {"name": "CNN"}
       ],
       "title": "Plane drops leaflets over Havana",
-      "utc": "21:00"
+      "utc": "15:00"
     },
     {
       "area": "North America",
-      "brief": "John Bolton, who served as Donald Trump's national security adviser, was handed a six-month prison term after a court found him guilty of mishandling classified material.",
+      "brief": "John Bolton, who served as Donald Trump's national security adviser, was handed a six-month prison term after pleading guilty to mishandling classified material.",
       "coords": {
         "latitude": 38.9,
         "longitude": -77.04
@@ -732,7 +728,7 @@
       "editor_notes": "Bolton sentencing: six months for mishandling classified material.",
       "evidence": [
         {"text": "John Bolton sentenced to six months"},
-        {"text": "Convicted of mishandling classified material"},
+        {"text": "Pleaded guilty to keeping national defence information"},
         {"text": "Former national security adviser under Trump"}
       ],
       "figures": [
@@ -742,15 +738,17 @@
       "id": 23,
       "level": 3,
       "links": [
-        {"href": "https://www.bahjom.com/recaps/global/2026-week-49"}
+        {"href": "https://www.cnn.com/2026/12/04/politics/john-bolton-sentencing?cid=external-feeds_iluminar_meta"},
+        {"href": "https://www.wamc.org/2026-12-04/john-bolton-sentenced-to-6-months-in-prison-over-sharing-classified-materials"}
       ],
       "location": "Washington DC",
       "next_up": "Any appeal from Bolton's lawyers.",
       "attribution": [
-        {"name": "Bahjom weekly recap"}
+        {"name": "CNN"},
+        {"name": "WAMC"}
       ],
       "title": "Bolton gets six months over papers",
-      "utc": "22:20"
+      "utc": "19:33"
     },
     {
       "area": "Africa",
@@ -770,12 +768,14 @@
       "id": 24,
       "level": 3,
       "links": [
-        {"href": "https://www.joyofgreen.eu/business"}
+        {"href": "https://geoxaxis.com/somali-deputy-prime-minister-reiterates-rejection-of-israels-recognition-of-breakaway-somaliland/"},
+        {"href": "https://Somalireport.com/article/454/somalia-draws-a-red-line-no-israeli-military-base-in-somaliland"}
       ],
       "location": "Mogadishu",
       "next_up": "Whether other states follow Israel's recognition.",
       "attribution": [
-        {"name": "Joy of Green global news"}
+        {"name": "Anadolu Agency"},
+        {"name": "Somali Report"}
       ],
       "title": "Rejects Israel's nod to Somaliland",
       "utc": "23:10"
@@ -790,20 +790,22 @@
       "country_name": "Uzbekistan",
       "editor_notes": "Central Asia: a ruling party rebrand with a new leader.",
       "evidence": [
-        {"text": "Ruling party rebranded"},
-        {"text": "New leader chosen"}
+        {"text": "Party renamed from UzLiDeP to New Uzbekistan"},
+        {"text": "Saida Mirziyoyeva elected chair"}
       ],
       "figures": [],
       "how_sure": "REPORTED",
       "id": 25,
       "level": 3,
       "links": [
-        {"href": "https://www.joyofgreen.eu/business"}
+        {"href": "https://srnnews.com/uzbek-ruling-party-proposes-presidents-powerful-daughter-as-new-leader/"},
+        {"href": "https://thediplomaticinsight.com/saida-mirziyoyeva-chairwoman-uzbekistan-ruling-party/"}
       ],
       "location": "Tashkent",
       "next_up": "What the rebrand means for policy.",
       "attribution": [
-        {"name": "Joy of Green global news"}
+        {"name": "Reuters"},
+        {"name": "The Diplomatic Insight"}
       ],
       "title": "Ruling party rebrands, picks new chief",
       "utc": "23:40"
@@ -826,12 +828,12 @@
       "id": 26,
       "level": 3,
       "links": [
-        {"href": "https://www.joyofgreen.eu/business"}
+        {"href": "https://www.voiceofemirates.com/en/politics/2026/12/05/turkish-foreign-minister-speaking-from-doha-calls-for-the-establishment-of-a-regional-defense-bloc/"}
       ],
       "location": "Doha",
       "next_up": "Which states sign up to the idea.",
       "attribution": [
-        {"name": "Joy of Green global news"}
+        {"name": "Voice of Emirates"}
       ],
       "title": "Ankara proposes regional defence bloc",
       "utc": "23:55"
@@ -854,15 +856,17 @@
       "id": 27,
       "level": 3,
       "links": [
-        {"href": "https://www.joyofgreen.eu/business"}
+        {"href": "https://en.reflect.ee/article/european-commission-considers-requiring-oil-and-gas-firms-to-invest-in-carbon-st-b5e132"},
+        {"href": "https://legiseye.com/esg/news/eu-considers-forcing-big-oil-to-store-carbon-as-a-condition-to-keep-selling-f665fe28"}
       ],
       "location": "Brussels",
       "next_up": "The formal proposal and industry reaction.",
       "attribution": [
-        {"name": "Joy of Green global news"}
+        {"name": "Reflect.ee"},
+        {"name": "Legiseye"}
       ],
       "title": "May force oil giants to capture carbon",
-      "utc": "12:30"
+      "utc": "18:06"
     },
     {
       "area": "Europe",
@@ -875,7 +879,8 @@
       "editor_notes": "Culture story: 8,000 artefacts return to Greece.",
       "evidence": [
         {"text": "More than 8,000 Stone Age artefacts returned"},
-        {"text": "Germany handed them back to Greece"}
+        {"text": "Germany handed them back to Greece"},
+        {"text": "Handed over at the Greek embassy in Berlin"}
       ],
       "figures": [
         {"metric": "pieces", "value": 8000}
@@ -884,12 +889,12 @@
       "id": 28,
       "level": 3,
       "links": [
-        {"href": "https://worldinsummary.com/kr/en/sections/world/"}
+        {"href": "https://www.nampa.org/text/23082612"}
       ],
       "location": "Berlin",
       "next_up": "Where the artefacts will be displayed.",
       "attribution": [
-        {"name": "World in Summary"}
+        {"name": "Xinhua"}
       ],
       "title": "Returns 8,000 artefacts to Greece",
       "utc": "13:45"
@@ -914,15 +919,17 @@
       "id": 29,
       "level": 3,
       "links": [
-        {"href": "https://worldinsummary.com/kr/en/sections/world/"}
+        {"href": "https://aapnews.aap.com.au/news/billion-dollar-benefit-touted-for-under-threat-treaty"},
+        {"href": "https://firstnationsnews.com.au/treaty-to-be-axed-despite-billion-dollar-benefit-claims/"}
       ],
       "location": "Melbourne",
       "next_up": "The treaty's next steps in Victoria's parliament.",
       "attribution": [
-        {"name": "World in Summary"}
+        {"name": "AAP"},
+        {"name": "First Nations News"}
       ],
       "title": "Treaty set to add $2.3bn for Victoria",
-      "utc": "15:10"
+      "utc": "02:23"
     },
     {
       "area": "Sport",
@@ -935,8 +942,8 @@
       "editor_notes": "Serie A thriller in Frosinone: eight goals shared.",
       "evidence": [
         {"text": "Frosinone 4, Inter 4"},
-        {"text": "Serie A, 6 December 2026"},
-        {"text": "Napoli lost 0-1 to Lecce the same day"}
+        {"text": "Serie A, 5 December 2026"},
+        {"text": "Frosinone led 4-1 at half-time before Inter's late rally"}
       ],
       "figures": [
         {"metric": "frosinone", "value": 4},
@@ -946,21 +953,21 @@
       "id": 30,
       "level": 3,
       "links": [
-        {"href": "https://www.livescores.com/football/2026-12-06/?tz=7"},
-        {"href": "https://scoremondo.com/en/date/2026-12-06"}
+        {"href": "https://www.inter.it/en/news/frosinone-inter-serie-a-2026-27"},
+        {"href": "https://www.soccernews.com/it-could-have-been-worse-inter-boss-chivu-credits-frosinone-after-eight-goal-thriller/409558/"}
       ],
       "location": "Frosinone",
       "next_up": "Inter's next league fixture.",
       "attribution": [
-        {"name": "LiveScore"},
-        {"name": "ScoreMondo"}
+        {"name": "Inter"},
+        {"name": "SoccerNews"}
       ],
       "title": "Eight-goal draw for Frosinone and Inter",
-      "utc": "17:20"
+      "utc": "19:30"
     },
     {
       "area": "Sport",
-      "brief": "England's women beat Ukraine 3-0 in a Women's World Cup qualifying playoff, keeping their road to the finals on track.",
+      "brief": "England's women beat Ukraine 3-0 in a Women's World Cup qualifying playoff, sealing their place at the finals in Brazil.",
       "coords": {
         "latitude": 51.5,
         "longitude": -0.1
@@ -969,7 +976,8 @@
       "editor_notes": "World Cup qualifying: England beat Ukraine 3-0.",
       "evidence": [
         {"text": "England Women 3, Ukraine Women 0"},
-        {"text": "UEFA Women's World Cup qualifying playoff"}
+        {"text": "UEFA Women's World Cup qualifying playoff"},
+        {"text": "England won 7-0 on aggregate to reach Brazil 2027"}
       ],
       "figures": [
         {"metric": "england", "value": 3},
@@ -979,15 +987,17 @@
       "id": 31,
       "level": 3,
       "links": [
-        {"href": "https://www.livescores.com/football/2026-12-06/?tz=7"}
+        {"href": "https://www.skysports.com/football/england-women-vs-ukraine-women/report/578867"},
+        {"href": "https://www.livescore.com/en/news/football/croatian-cup/lionesses-confirm-qualification-for-2027-world-cup-with-win-over-ukraine-hayters/"}
       ],
       "location": "London",
-      "next_up": "The second leg of the playoff.",
+      "next_up": "The draw for the finals in Brazil.",
       "attribution": [
+        {"name": "Sky Sports"},
         {"name": "LiveScore"}
       ],
       "title": "Women cruise 3-0 past Ukraine",
-      "utc": "19:35"
+      "utc": "19:20"
     },
     {
       "area": "Middle East",
@@ -1000,19 +1010,21 @@
       "editor_notes": "West Bank raid: a youth killed, reported by local sources.",
       "evidence": [
         {"text": "IDF raid in the West Bank"},
-        {"text": "A Palestinian youth killed"}
+        {"text": "An 18-year-old was shot dead in Beit Fajjar, south of Bethlehem"}
       ],
       "figures": [],
       "how_sure": "REPORTED",
       "id": 32,
       "level": 3,
       "links": [
-        {"href": "https://www.joyofgreen.eu/business"}
+        {"href": "https://www.nampa.org/text/23083279"},
+        {"href": "https://www.presstv.co.uk/Detail/2026/12/06/782504/palestinians-mourn-teenager-shot-dead-in-west-bank"}
       ],
       "location": "West Bank",
       "next_up": "The army's account of the raid.",
       "attribution": [
-        {"name": "Joy of Green global news"}
+        {"name": "Xinhua"},
+        {"name": "PressTV"}
       ],
       "title": "Youth killed in West Bank raid",
       "utc": "20:40"
@@ -1037,12 +1049,12 @@
       "id": 33,
       "level": 3,
       "links": [
-        {"href": "https://www.joyofgreen.eu/business"}
+        {"href": "https://thegaze.media/news/britain-to-build-two-fast-attack-boats-for-ukraine-in-100-million-naval-push"}
       ],
       "location": "London",
       "next_up": "When the boats are delivered.",
       "attribution": [
-        {"name": "Joy of Green global news"}
+        {"name": "The Gaze"}
       ],
       "title": "Two fast boats bound for Ukraine",
       "utc": "21:30"
@@ -1109,7 +1121,7 @@
     },
     {
       "caption": "killed in mine attack",
-      "figure": "8"
+      "figure": "9"
     },
     {
       "caption": "Gambia voters",
@@ -1172,24 +1184,24 @@
         "item": "Ecuador El Nino rains"
       }
     ],
-    "basis": "Every story in this edition happened, or was first reported, on Sunday 6 December 2026 in some time zone. The three items above were considered and excluded because they belong to earlier days."
+    "basis": "Seven stories broke 4-5 Dec, still reported on 6 Dec: Fuding fire, Reko Diq attack, Fort Hood execution, F-16 crash, Gambia vote, Chelsea 3-0, Barcelona 4-1."
   },
   "utc_line": [
     {
       "event": "Gambia count",
-      "at": "00:30"
+      "at": "17:00"
     },
     {
       "event": "Execution",
-      "at": "01:10"
+      "at": "19:17"
     },
     {
       "event": "Mine attack",
-      "at": "03:40"
+      "at": "10:43"
     },
     {
       "event": "F-16 down",
-      "at": "05:15"
+      "at": "~01:00"
     },
     {
       "event": "Nigeria",
@@ -1197,11 +1209,11 @@
     },
     {
       "event": "Chelsea 3-0",
-      "at": "15:40"
+      "at": "14:20"
     },
     {
       "event": "Barcelona 4-1",
-      "at": "18:05"
+      "at": "21:50"
     }
   ]
 }

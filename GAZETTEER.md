@@ -6,7 +6,7 @@ story, and the country colour used for it on the page.
 | Pin | Place | Country | Lat, Lon | Story |
 | --- | ----- | ------- | -------- | ----- |
 | 1 | Fort Hood, Texas | United States | 31.10, -97.80 | The execution |
-| 2 | Guangdong | China | 23.10, 113.30 | The tunnel fire |
+| 2 | Fuding, Fujian | China | 27.33, 120.21 | The tunnel fire |
 | 3 | Reko Diq, Balochistan | Pakistan | 29.00, 62.00 | The mine attack |
 | 4 | Strait of Hormuz | Iran | 26.50, 56.50 | The F-16 down |
 | 5 | Banjul | Gambia | 13.45, -16.60 | The Gambia vote |

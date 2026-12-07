@@ -45,7 +45,7 @@ gravity after North America.
 
 ## Asia-Pacific — 4
 
-2. The Guangdong tunnel fire (feature)
+2. The Fujian tunnel fire (feature)
 3. The Reko Diq attack (feature)
 25. The Uzbekistan party rebrand (brief)
 29. The Victoria treaty estimate (brief)

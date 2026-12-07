@@ -14,36 +14,36 @@ statements. Scene: a dawn range, a flag at half-mast, three
 target posts. Watch: the families' reaction and the Army's
 account of the method.
 
-## 2 — The Guangdong tunnel fire (China)
+## 2 — The Fujian tunnel fire (China)
 
-A lorry caught fire in an expressway tunnel; 26 people were
-killed, trapped behind the blaze. CONFIRMED: state media plus
-the wires. Scene: a tunnel mouth glowing with fire, smoke
-curling out. Watch: the inquiry into the lorry and the
-tunnel's safety rules.
+A lorry caught fire in the Jikeng Tunnel at Fuding, Fujian;
+26 people were killed, trapped behind the blaze. CONFIRMED:
+state media plus the wires. Scene: a tunnel mouth glowing
+with fire, smoke curling out. Watch: the inquiry into the
+lorry and the tunnel's safety rules.
 
 ## 3 — The Reko Diq attack (Pakistan)
 
-Gunmen hit the copper and gold mine in Balochistan: eight
-killed — five Pakistanis, two Australians, one South African —
-about 30 staff held hostage, all seven gunmen killed, a
-soldier dead in the firefight. CONFIRMED: the BBC and the AP.
+Gunmen hit the copper and gold mine in Balochistan: nine
+killed — six Pakistanis, two South Africans, one Australian —
+23 staff held hostage, all seven gunmen killed, nineteen
+hostages freed and four dead. CONFIRMED: CNN and the AP.
 Scene: a desert camp at dusk with a headframe. Watch: who
 claims it, and what Canberra and Pretoria say.
 
 ## 4 — The F-16 down (Iran)
 
 A US jet went down in the Strait of Hormuz; the pilot ejected
-and an unmanned boat pulled him from the sea. Iran claims a
-second US jet shot it down by mistake — carried as a claim,
-not a fact. REPORTED. Scene: a jet over the strait, a small
+and an unmanned boat pulled him from the sea. US Central
+Command's first assessment: another US jet shot it down by
+mistake. REPORTED. Scene: a jet over the strait, a small
 rescue boat below. Watch: the US investigation.
 
 ## 5 — The Gambia votes (Gambia)
 
 Polls closed in the marble ballot: 1.14 million voters, seven
 candidates, Barrow seeking a third term, results expected
-Sunday. CONFIRMED: the AP and Al Jazeera. Scene: a ballot
+Sunday. CONFIRMED: the AP and 234Radio. Scene: a ballot
 drum, marbles dropping in, a bell. Watch: the commission's
 official result.
 
@@ -51,14 +51,14 @@ official result.
 
 Winter storms flooded about 22,000 tents; more than 220,000
 displaced people affected; 103,000 tents reported damaged.
-REPORTED: Gaza's media office, via Al Jazeera. Scene: tent
+REPORTED: Gaza's media office, via Tasnim and ANTARA. Scene: tent
 rows standing in water under rain. Watch: tent and tarpaulin
 deliveries.
 
 ## 7 — Chelsea 3, Liverpool 0 (England)
 
 The day's biggest result in England, at Stamford Bridge.
-CONFIRMED: LiveScore and ScoreMondo. Scene: a floodlit
+CONFIRMED: LiveScore and The Times. Scene: a floodlit
 stadium with a 3-0 board. Watch: the table after the weekend.
 
 ## 8 — The market rout (United States)
@@ -71,15 +71,15 @@ meeting on 8-9 December.
 
 ## 9 — The Farasan missile (Saudi Arabia)
 
-A Houthi missile hit the Farasan port; the Saudi-led coalition
-answered with strikes after threats to Riyadh and Jeddah.
+A Houthi missile hit the Farasan port; damage was limited
+and no casualties were reported.
 REPORTED. Scene: a pier, a ship, a missile trail offshore.
 Watch: whether the Red Sea lane stays open.
 
 ## 10 — The Nigeria raids (Nigeria)
 
 At least 30 people killed in attacks on villages in central
-Nigeria. REPORTED: local reporting. Scene: huts at dusk.
+Nigeria. REPORTED: Reuters. Scene: huts at dusk.
 Watch: the toll confirmed by state authorities.
 
 ## 11 — Nvidia's filing (United States)
@@ -99,6 +99,6 @@ ceasefire calls become a proposal.
 
 ## 13 — Barcelona 4, Celta 1 (Spain)
 
-The biggest win of the Spanish weekend. CONFIRMED: LiveScore
-and ScoreMondo. Scene: a floodlit stadium with a 4-1 board.
+The biggest win of the Spanish weekend. CONFIRMED: TBS News
+and SoccerMag. Scene: a floodlit stadium with a 4-1 board.
 Watch: the title race after the weekend.
